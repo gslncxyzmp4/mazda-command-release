@@ -1,15 +1,15 @@
 {
-  "versionName": "0.42",
-  "versionCode": 6,
+  "versionName": "0.43",
+  "versionCode": 7,
   "publishedAt": "2026-12-18",
   "size": 2215060,
-  "md5": "be9c7f7e304303270eb24dcdf86fc3ae",
-  "sha256": "89e88b1a37138789899da1ed298813e6272a879d1d1cc56d03bcbeca7ce57862",
+  "md5": "7c2115102637c34a5151bd58bbd18377",
+  "sha256": "552183db9975a6da95f47a23fdd50c833fd86ec77f6657e6124877d405439292",
   "minVersionCode": 1,
-  "apk": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.42/MazdaCommand_0.42.apk",
+  "apk": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.43/MazdaCommand_0.43.apk",
   "mirrors": {
-    "github": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.42/MazdaCommand_0.42.apk",
-    "gitee": "https://gitee.com/gslncxyzmp4/mazda-command-release/raw/master/MazdaCommand_0.42.apk"
+    "github": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.43/MazdaCommand_0.43.apk",
+    "gitee": "https://gitee.com/gslncxyzmp4/mazda-command-release/raw/master/MazdaCommand_0.43.apk"
   },
-  "notes": "0.42 修复版：\n1. 检查更新全新改造：多源并发竞速 + 9 秒整体超时（不再逐个源等到 1 分钟，更不会卡死）\n2. 手动跟随 301/302 跳转（修复码云 raw 302 到 raw.giteeusercontent.com 被当成失败的问题）\n3. 增加 Ednovas / FastGit 下载线路，剔除返回 403 的 iMciel；剔除后自动兜底下一线路\n4. 检查失败时显示具体原因（哪个源、什么错），不再是笼统的「请检查网络」\n5. 「重试检查」按钮现在会真正重新检查"
+  "notes": "0.43 更新：\n1. 新增后台清理旧 OTA 安装包：安装新版重新打开 App 后，自动删除 files/ota 下旧版本 update_*.apk\n2. 开始新下载时顺手清理除本次目标外的旧包，非 OTA 文件不误删\n3. 清理在后台线程执行，不阻塞界面"
 }
