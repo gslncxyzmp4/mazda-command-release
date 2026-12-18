@@ -1,0 +1,15 @@
+{
+  "versionName": "0.41",
+  "versionCode": 5,
+  "publishedAt": "2026-12-18",
+  "size": 2215060,
+  "md5": "01146bf7c6c522d0aa7fa530d71b8b6a",
+  "sha256": "f610ae583845d6fbd1ea3b9ae6c2d7eac9cdbc49f9b8639f6c78ea067ed68e85",
+  "minVersionCode": 1,
+  "apk": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.41/MazdaCommand_0.41.apk",
+  "mirrors": {
+    "github": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.41/MazdaCommand_0.41.apk",
+    "gitee": "https://gitee.com/gslncxyzmp4/mazda-command-release/raw/master/MazdaCommand_0.41.apk"
+  },
+  "notes": "0.41 修复版：\n1. OTA 改用 Mazda Command 专属新分发仓（GitHub + 码云双源）\n2. 修复 GitHub 加速线路点选无响应（选中态不刷新）\n3. 修复码云源无直链时回退 GitHub 地址却未走代理导致下载失败\n4. 下载校验优先 SHA-256（兼容 MD5）"
+}
