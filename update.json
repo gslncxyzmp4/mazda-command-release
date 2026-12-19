@@ -1,15 +1,15 @@
 {
-  "versionName": "0.47",
-  "versionCode": 11,
+  "versionName": "0.48",
+  "versionCode": 12,
   "publishedAt": "2026-12-19",
-  "size": 2642203,
-  "md5": "d09140c4c559a03842c2ffb9c1d67d5b",
-  "sha256": "19bc69430338dea7d293fb54c0544530f09247d5fc193aff9647850ae38bf40a",
+  "size": 3436238,
+  "md5": "c3d1eb91f60b0488e6907dbfe468840d",
+  "sha256": "6e6c2cfffeddfa1837d5c3549e758fb9f4571122c3e27b34810fa23cf64d4997",
   "minVersionCode": 1,
-  "apk": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.47/MazdaCommand_0.47.apk",
+  "apk": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.48/MazdaCommand_0.48.apk",
   "mirrors": {
-    "github": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.47/MazdaCommand_0.47.apk",
-    "gitee": "https://gitee.com/gslncxyzmp4/mazda-command-release/raw/master/MazdaCommand_0.47.apk"
+    "github": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.48/MazdaCommand_0.48.apk",
+    "gitee": "https://gitee.com/gslncxyzmp4/mazda-command-release/raw/master/MazdaCommand_0.48.apk"
   },
-  "notes": "0.47 更新：\nrelease: 0.47 账号体系补全与车辆管理（原厂对齐）\n\n新增：全屏登录门控(未登录/退出/被顶只显登录页)、注册账号与找回密码(原厂 newverifycode type=0/2 + register/resetpasswd)、车辆管理页(车牌/品牌/车型/VIN/发动机号/4S店/救援电话/设备信息,按原厂字段权限编辑,设备信息只读)、更换头像(/aodkey/avatar)、账号注销(getAccountStatus/logoutApply/logoutCancel)、我页能力状态补全。\n修复：登录等待过长(只等 login+roleAuth 即放行,其余后台异步补,sessionEpoch 防串写)、退出后仍可回主界面、头像退出重登丢失(清会话保留索引)、换号头像串号、退出登录重复入口、编辑当前车能力缓存不更新、删最后一辆车残留旧详情。\n底层：账号/密码(AndroidKeyStore AES-GCM)/车辆能力全量持久化,401 才清会话。compileDebugKotlin BUILD SUCCESSFUL。"
+  "notes": "0.48 更新：\nrelease: 0.48 借车授权·在线充值·扫码配对·手势锁·液态玻璃界面\n\n新增功能：\n1. 借车授权：按原厂流程实现授权方式选择、邀请码、授权记录与取消授权。\n2. 在线充值：车辆管理接入原厂 H5 充值页，支持一年/两年/三年套餐与车型专属续费地址，支持拉起支付宝/微信 App 支付。\n3. 扫一扫配对：扫描手表端二维码，通过 BLE 将当前账号令牌加密分片写入手表，支持全屏扫码与自动对焦。\n4. 设备维护：安全页网络下发重启 T-Box / F-Box，带确认提示与结果反馈。\n5. 手势锁（APP 锁）：冷启动、返回后台、锁屏后均需手势解锁。\n6. 侧边栏液态玻璃：面板透明直透壁纸，四圆角立体棱边与内部水滴玻璃控件，文字随深浅主题自适应。\n7. 侧边栏手势与同步边框：从屏幕任意位置向左滑动跟手收回；展开时右侧卡片显示同款水晶玻璃边框，与侧边栏同步收拢对齐。\n8. Dock 水滴胶囊：选中胶囊采用水滴高光与焦散结构，加入呼吸、按压水波、滑动拖尾回弹动效。\n9. 统一页面转场：二级/三级页面采用 iOS 风格整页转场，壁纸固定、内容视差、左缘投影，支持跟手右滑返回，返回触发区扩大到返回图标位置。\n10. 个人信息拆分：个人信息拆分为「用户信息修改」与「账号信息」两个二级入口。\n11. 开屏动画：新增底部 ZOOM-ZOOM 文案，扫光结束后缓慢淡入并静止展示。\n\n调整功能：\n1. 车辆能力排序：已开通项排在前面，未开通项排在后面。\n2. 车辆信息缓存：进入车辆信息不再重复刷新，支持下拉刷新获取最新数据。\n3. 到期时间展示：登录卡与「我」页补充 T-Box 到期时间，统一为「到期时间：」。\n4. 入口精简：移除「我」页重复的在线充值入口和车辆详情内重复的车辆转让入口。\n5. 车辆管理副标题：与二级菜单内容对齐为「查看车辆 · 本车能力 · 车辆转让 · 借车授权 · 服务续费」。\n6. 开屏精简：仅保留中间马自达 Logo 与底部 ZOOM-ZOOM，移除应用名与英文副标。"
 }
