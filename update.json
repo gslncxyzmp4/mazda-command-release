@@ -11,5 +11,5 @@
     "github": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.46/MazdaCommand_0.46.apk",
     "gitee": "https://gitee.com/gslncxyzmp4/mazda-command-release/raw/master/MazdaCommand_0.46.apk"
   },
-  "notes": "0.46 更新：\n修复已知 bug"
+  "notes": "0.46 更新：\n· 接入真实账号登录（密码 AES 加密），登录前需勾选同意《用户协议与隐私政策》\n· 登录后全量本地持久化：登录态、个人资料、当前车辆能力（车型/车牌/车图/蓝牙密钥/服务到期/绑定天数/借车授权）与车辆列表\n· 新增编辑个人资料、修改密码、清除缓存与隐私政策入口\n· 「我」页与账号与安全页补齐积分、当前车辆、借车车主/到期/授权、服务到期、绑定天数与本车能力展示\n· 登录过期仅在服务端返回 401 时清空本地会话并提示重新登录；退出登录仅清除本地账号数据"
 }
