@@ -1,15 +1,15 @@
 {
-  "versionName": "0.46",
-  "versionCode": 10,
+  "versionName": "0.47",
+  "versionCode": 11,
   "publishedAt": "2026-12-19",
-  "size": 2573343,
-  "md5": "dfb114af4cc0461ac39258c54543bce0",
-  "sha256": "15a6bc1e2e876b8efafdc9ea3528afda858966d8718cbddba0cb41ef5dab8b2f",
+  "size": 2642203,
+  "md5": "d09140c4c559a03842c2ffb9c1d67d5b",
+  "sha256": "19bc69430338dea7d293fb54c0544530f09247d5fc193aff9647850ae38bf40a",
   "minVersionCode": 1,
-  "apk": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.46/MazdaCommand_0.46.apk",
+  "apk": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.47/MazdaCommand_0.47.apk",
   "mirrors": {
-    "github": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.46/MazdaCommand_0.46.apk",
-    "gitee": "https://gitee.com/gslncxyzmp4/mazda-command-release/raw/master/MazdaCommand_0.46.apk"
+    "github": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.47/MazdaCommand_0.47.apk",
+    "gitee": "https://gitee.com/gslncxyzmp4/mazda-command-release/raw/master/MazdaCommand_0.47.apk"
   },
-  "notes": "0.46 更新：\n· 接入真实账号登录（密码 AES 加密），登录前需勾选同意《用户协议与隐私政策》\n· 登录后全量本地持久化：登录态、个人资料、当前车辆能力（车型/车牌/车图/蓝牙密钥/服务到期/绑定天数/借车授权）与车辆列表\n· 新增编辑个人资料、修改密码、清除缓存与隐私政策入口\n· 「我」页与账号与安全页补齐积分、当前车辆、借车车主/到期/授权、服务到期、绑定天数与本车能力展示\n· 登录过期仅在服务端返回 401 时清空本地会话并提示重新登录；退出登录仅清除本地账号数据"
+  "notes": "0.47 更新：\nrelease: 0.47 账号体系补全与车辆管理（原厂对齐）\n\n新增：全屏登录门控(未登录/退出/被顶只显登录页)、注册账号与找回密码(原厂 newverifycode type=0/2 + register/resetpasswd)、车辆管理页(车牌/品牌/车型/VIN/发动机号/4S店/救援电话/设备信息,按原厂字段权限编辑,设备信息只读)、更换头像(/aodkey/avatar)、账号注销(getAccountStatus/logoutApply/logoutCancel)、我页能力状态补全。\n修复：登录等待过长(只等 login+roleAuth 即放行,其余后台异步补,sessionEpoch 防串写)、退出后仍可回主界面、头像退出重登丢失(清会话保留索引)、换号头像串号、退出登录重复入口、编辑当前车能力缓存不更新、删最后一辆车残留旧详情。\n底层：账号/密码(AndroidKeyStore AES-GCM)/车辆能力全量持久化,401 才清会话。compileDebugKotlin BUILD SUCCESSFUL。"
 }
