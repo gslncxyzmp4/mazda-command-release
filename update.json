@@ -1,15 +1,15 @@
 {
-  "versionName": "0.51",
-  "versionCode": 15,
+  "versionName": "0.52",
+  "versionCode": 16,
   "publishedAt": "2026-12-20",
   "size": 3449702,
-  "md5": "924c210b2096a4ec56c1e0a546d3e09a",
-  "sha256": "0a293df2a8bcbcde0a5e9c4a22fdc75392ae6a18a00802c2ec1176d237852dc6",
+  "md5": "d0a0dfe414a79dcc47eda7d7ac0c6a06",
+  "sha256": "c7859e931f53474defed75503bf789c204178c724d34ddc1776c0f98136bf6c8",
   "minVersionCode": 1,
-  "apk": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.51/MazdaCommand_0.51.apk",
+  "apk": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.52/MazdaCommand_0.52.apk",
   "mirrors": {
-    "github": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.51/MazdaCommand_0.51.apk",
-    "gitee": "https://gitee.com/gslncxyzmp4/mazda-command-release/raw/master/MazdaCommand_0.51.apk"
+    "github": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.52/MazdaCommand_0.52.apk",
+    "gitee": "https://gitee.com/gslncxyzmp4/mazda-command-release/raw/master/MazdaCommand_0.52.apk"
   },
-  "notes": "0.51 更新：\nrelease: 0.51 充值页液态玻璃重做·AOD接口对齐·弹窗与圆角统一\n\n修复：\n1. 在线充值：改用 AOD 原厂 recharge_obd 页面并在主文档预置注入样式，透明底透出液态玻璃卡片/壁纸，首次加载预加载完成后淡入；确认/支付/提醒等弹窗改半透明液态玻璃并固定视口居中；支付宝/微信跳转对齐原厂。修复选微信/支付宝提示「设备不存在，不能充值」、打开先闪黑与弹窗顶部裁切。\n2. 登录成功瞬间闪「设备使用期限还有1天」：登录响应 DevInfo 缺 expired_days 时按 -16 占位，等 appSync 返回真实值。\n3. 登录界面账号/密码输入框去掉外圈描边轮廓。\n4. 网络层按 AOD 0.1.89 源码全面核对：注册/找回验证码拆分、/user/newverifycode(type=7)、stopsim_bind、/aodkey/clearDefaultCar、邀请码去 mobile 改走 /lend/mobileInvite、借车列表分组解析、控车常量改 v3 /api/v3/car/ctrl。\n5. 卡片不透明度在液态玻璃开启后生效；提交型/危险按钮改磨砂玻璃；全 App 弹窗统一液态玻璃；统一 Mac 连续圆角 20dp；点击触感改用 Android 官方触感通道；设置页卡片玻璃推拉过渡。\n\n其他：\n- 应用名改为「马自达控车」。\n- 侧边栏玻璃块与卡片液态玻璃开关联动；二级/三级页滚动渐隐、移除顶栏下切割线。"
+  "notes": "0.52 更新：\nrelease: 0.52 正式版（0.51 本地测试版升级，修正 OTA 版本号）\n\n- versionName 0.51 → 0.52，versionCode 15 → 16，使已装 0.51 本地测试版的设备可收到 OTA 更新。\n- 内置更新日志同步为 0.52；内容与 0.51 发布内容一致（充值页液态玻璃重做、AOD 接口对齐、三项修复、弹窗与圆角统一等）。"
 }
