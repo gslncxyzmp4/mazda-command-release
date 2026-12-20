@@ -1,15 +1,15 @@
 {
-  "versionName": "0.53",
-  "versionCode": 17,
+  "versionName": "0.54",
+  "versionCode": 18,
   "publishedAt": "2026-12-20",
-  "size": 3482470,
-  "md5": "709c4395b3a7d4de7eb0e13d364484e4",
-  "sha256": "da9a8ddcf8aa6449c0ce8cc7ed6c972cb5348c93473124597630f5ef678fdce8",
+  "size": 3516968,
+  "md5": "b0b11ef573893f66974ad25fb78d869c",
+  "sha256": "ce0283c3771dd64f0766ab4b537ade562ac30c0a8ee667a741b7870153963518",
   "minVersionCode": 1,
-  "apk": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.53/MazdaCommand_0.53.apk",
+  "apk": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.54/MazdaCommand_0.54.apk",
   "mirrors": {
-    "github": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.53/MazdaCommand_0.53.apk",
-    "gitee": "https://gitee.com/gslncxyzmp4/mazda-command-release/raw/master/MazdaCommand_0.53.apk"
+    "github": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.54/MazdaCommand_0.54.apk",
+    "gitee": "https://gitee.com/gslncxyzmp4/mazda-command-release/raw/master/MazdaCommand_0.54.apk"
   },
-  "notes": "0.53 更新：\nrelease: 0.53 实时车况·蓝牙控车通道·更新弹窗磨砂底\n\n新增：\n- 实时车况：/car/status 8 秒轮询 + 手动刷新、/car/location 位置解析、wss WebSocket（token 首帧、30s ping、断线重连、status/ac 合并、kick/login/expires 踢下线）。\n- 蓝牙控车通道：自动连接开关（默认关）、9s 扫描 0xFF 广播 IMEI 认车、已绑定 MAC 优先直连、02f0/03f0 优先回退 ffb0/ffb2、CCCD/MTU 247；bt_code.key 走原厂 libmyblesec 等价算法（变体 XXTEA + FNV-1a + LCG）完成 0x81 握手；0x0A/0x05 通知解析车况，0x88 回执显示。\n- 双通道控车：蓝牙已认证走本地加密帧（基础指令 1–8：锁/解锁/寻车/启动/熄火/后备箱），否则走云端 /car/ctrl；蓝牙失败不回落云端。\n- 车辆页接入真实车况指标卡 / 实时车况卡 / 蓝牙控车卡与 6 个控车按钮。\n\n修复：\n- OTA 更新弹窗背景过透看不清：弹窗实时采样页面背景做高斯模糊（API 31+），叠加固定高不透明度磨砂乳白/雾灰罩层与细亮边，不再随全局玻璃透明度变透；遮罩加深至 50%。\n\n其他：\n- versionName 0.53 / versionCode 17；内置更新日志新增 0.53；新增 15 条单测，全量 95 条通过。"
+  "notes": "0.54 更新：\nrelease: 0.54 原厂蓝牙加密·状态三路合并·连接握手对齐\n\n更新说明：\n1. 蓝牙加密改用原厂 arm64 libmyblesec.so（JNI encryptinit/encrypt/decrypt/encryptmain），release 保留 JNI 符号；原生加载成功即全程原生，调用异常判本次失败不降级。\n2. 状态三路合并对齐原厂：WS 去 devid 过滤、云端未认证整份覆盖/已认证在线只覆盖空调油量电量里程、BLE 通知字段级合入，补转速与洗修字段，在线判定 online==\"1\"。\n3. 蓝牙连接握手对齐原厂：0x0A/0x05 类型与有效项修正、20 秒总超时仅武装一次、9 秒不停扫仅兜底已绑定 MAC、广播认车取最后一条厂商数据且仅命中条目更新配对标记、PKE 9 字节帧、借车无感 8 字节首帧、旧回调与过期连接作废。\n4. 单测 122 条连续两遍通过。"
 }
