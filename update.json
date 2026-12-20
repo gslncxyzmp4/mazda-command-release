@@ -1,15 +1,15 @@
 {
-  "versionName": "0.55",
-  "versionCode": 19,
+  "versionName": "0.56",
+  "versionCode": 20,
   "publishedAt": "2026-12-20",
   "size": 3516968,
-  "md5": "bcfe8a8e77d5fd46408959554dead4fc",
-  "sha256": "f5e880d616b1bffdfe213d870b44c96d83942a3c2c579f3ef6a1fa28e99e53fe",
+  "md5": "944ced2bd52694a4b1d3e956de236682",
+  "sha256": "6316e9a774b4b0125b01f68b53462bdb1d446420c151f5daf284a58b16ffab38",
   "minVersionCode": 1,
-  "apk": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.55/MazdaCommand_0.55.apk",
+  "apk": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.56/MazdaCommand_0.56.apk",
   "mirrors": {
-    "github": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.55/MazdaCommand_0.55.apk",
-    "gitee": "https://gitee.com/gslncxyzmp4/mazda-command-release/raw/master/MazdaCommand_0.55.apk"
+    "github": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.56/MazdaCommand_0.56.apk",
+    "gitee": "https://gitee.com/gslncxyzmp4/mazda-command-release/raw/master/MazdaCommand_0.56.apk"
   },
-  "notes": "0.55 更新：\nrelease: 0.55 WS 双端抢连退让·已连接按认证确认\n\n更新说明：\n1. 修复同账号手机与手表 WS 互顶闪断：手机端认证通过后存活不足 5 秒即断开判定为被其它端抢连，主动退让不再自动重连（8 秒轮询照常）；回前台（onStop 门控）/下拉刷新/网络恢复时重新连接一次。\n2. WS「已连接」改为收到服务端 response status=200 后才置真，非 200 断开并按登录过期提示重新登录。\n3. 新增 CarLiveWsLinkTest；全量单测 126 条连续两遍通过。"
+  "notes": "0.56 更新：\nrelease: 0.56 WS 退让后低频探测·手表退出手机自动接回\n\n更新说明：\n1. 手机端 WS 退让后不再永久停止重连：按冷却时间低频探测（首次 30 秒，探测仍被抢则翻倍 60→120→240→300 秒封顶），手表退出/退后台后最多约 30 秒自动接回推送。\n2. 探测仅在 App 前台执行（ON_STOP 停止），避免后台反复顶掉手表；回前台/下拉刷新/网络恢复立即解除退让并重置冷却 30 秒；探测连接稳定满 5 秒视为真正恢复。\n3. 补充冷却序列与前台门控契约测试；全量单测 128 条连续两遍通过。"
 }
