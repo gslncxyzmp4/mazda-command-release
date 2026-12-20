@@ -1,15 +1,15 @@
 {
-  "versionName": "0.52",
-  "versionCode": 16,
+  "versionName": "0.53",
+  "versionCode": 17,
   "publishedAt": "2026-12-20",
-  "size": 3449702,
-  "md5": "d0a0dfe414a79dcc47eda7d7ac0c6a06",
-  "sha256": "c7859e931f53474defed75503bf789c204178c724d34ddc1776c0f98136bf6c8",
+  "size": 3482470,
+  "md5": "709c4395b3a7d4de7eb0e13d364484e4",
+  "sha256": "da9a8ddcf8aa6449c0ce8cc7ed6c972cb5348c93473124597630f5ef678fdce8",
   "minVersionCode": 1,
-  "apk": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.52/MazdaCommand_0.52.apk",
+  "apk": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.53/MazdaCommand_0.53.apk",
   "mirrors": {
-    "github": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.52/MazdaCommand_0.52.apk",
-    "gitee": "https://gitee.com/gslncxyzmp4/mazda-command-release/raw/master/MazdaCommand_0.52.apk"
+    "github": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.53/MazdaCommand_0.53.apk",
+    "gitee": "https://gitee.com/gslncxyzmp4/mazda-command-release/raw/master/MazdaCommand_0.53.apk"
   },
-  "notes": "0.52 更新：\nrelease: 0.52 正式版（0.51 本地测试版升级，修正 OTA 版本号）\n\n- versionName 0.51 → 0.52，versionCode 15 → 16，使已装 0.51 本地测试版的设备可收到 OTA 更新。\n- 内置更新日志同步为 0.52；内容与 0.51 发布内容一致（充值页液态玻璃重做、AOD 接口对齐、三项修复、弹窗与圆角统一等）。"
+  "notes": "0.53 更新：\nrelease: 0.53 实时车况·蓝牙控车通道·更新弹窗磨砂底\n\n新增：\n- 实时车况：/car/status 8 秒轮询 + 手动刷新、/car/location 位置解析、wss WebSocket（token 首帧、30s ping、断线重连、status/ac 合并、kick/login/expires 踢下线）。\n- 蓝牙控车通道：自动连接开关（默认关）、9s 扫描 0xFF 广播 IMEI 认车、已绑定 MAC 优先直连、02f0/03f0 优先回退 ffb0/ffb2、CCCD/MTU 247；bt_code.key 走原厂 libmyblesec 等价算法（变体 XXTEA + FNV-1a + LCG）完成 0x81 握手；0x0A/0x05 通知解析车况，0x88 回执显示。\n- 双通道控车：蓝牙已认证走本地加密帧（基础指令 1–8：锁/解锁/寻车/启动/熄火/后备箱），否则走云端 /car/ctrl；蓝牙失败不回落云端。\n- 车辆页接入真实车况指标卡 / 实时车况卡 / 蓝牙控车卡与 6 个控车按钮。\n\n修复：\n- OTA 更新弹窗背景过透看不清：弹窗实时采样页面背景做高斯模糊（API 31+），叠加固定高不透明度磨砂乳白/雾灰罩层与细亮边，不再随全局玻璃透明度变透；遮罩加深至 50%。\n\n其他：\n- versionName 0.53 / versionCode 17；内置更新日志新增 0.53；新增 15 条单测，全量 95 条通过。"
 }
