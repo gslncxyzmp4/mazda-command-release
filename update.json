@@ -1,15 +1,15 @@
 {
-  "versionName": "0.54",
-  "versionCode": 18,
+  "versionName": "0.55",
+  "versionCode": 19,
   "publishedAt": "2026-12-20",
   "size": 3516968,
-  "md5": "b0b11ef573893f66974ad25fb78d869c",
-  "sha256": "ce0283c3771dd64f0766ab4b537ade562ac30c0a8ee667a741b7870153963518",
+  "md5": "bcfe8a8e77d5fd46408959554dead4fc",
+  "sha256": "f5e880d616b1bffdfe213d870b44c96d83942a3c2c579f3ef6a1fa28e99e53fe",
   "minVersionCode": 1,
-  "apk": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.54/MazdaCommand_0.54.apk",
+  "apk": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.55/MazdaCommand_0.55.apk",
   "mirrors": {
-    "github": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.54/MazdaCommand_0.54.apk",
-    "gitee": "https://gitee.com/gslncxyzmp4/mazda-command-release/raw/master/MazdaCommand_0.54.apk"
+    "github": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.55/MazdaCommand_0.55.apk",
+    "gitee": "https://gitee.com/gslncxyzmp4/mazda-command-release/raw/master/MazdaCommand_0.55.apk"
   },
-  "notes": "0.54 更新：\nrelease: 0.54 原厂蓝牙加密·状态三路合并·连接握手对齐\n\n更新说明：\n1. 蓝牙加密改用原厂 arm64 libmyblesec.so（JNI encryptinit/encrypt/decrypt/encryptmain），release 保留 JNI 符号；原生加载成功即全程原生，调用异常判本次失败不降级。\n2. 状态三路合并对齐原厂：WS 去 devid 过滤、云端未认证整份覆盖/已认证在线只覆盖空调油量电量里程、BLE 通知字段级合入，补转速与洗修字段，在线判定 online==\"1\"。\n3. 蓝牙连接握手对齐原厂：0x0A/0x05 类型与有效项修正、20 秒总超时仅武装一次、9 秒不停扫仅兜底已绑定 MAC、广播认车取最后一条厂商数据且仅命中条目更新配对标记、PKE 9 字节帧、借车无感 8 字节首帧、旧回调与过期连接作废。\n4. 单测 122 条连续两遍通过。"
+  "notes": "0.55 更新：\nrelease: 0.55 WS 双端抢连退让·已连接按认证确认\n\n更新说明：\n1. 修复同账号手机与手表 WS 互顶闪断：手机端认证通过后存活不足 5 秒即断开判定为被其它端抢连，主动退让不再自动重连（8 秒轮询照常）；回前台（onStop 门控）/下拉刷新/网络恢复时重新连接一次。\n2. WS「已连接」改为收到服务端 response status=200 后才置真，非 200 断开并按登录过期提示重新登录。\n3. 新增 CarLiveWsLinkTest；全量单测 126 条连续两遍通过。"
 }
