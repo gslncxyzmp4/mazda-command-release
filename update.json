@@ -1,15 +1,15 @@
 {
-  "versionName": "0.57",
-  "versionCode": 21,
+  "versionName": "0.58",
+  "versionCode": 22,
   "publishedAt": "2026-12-21",
   "size": 3516968,
-  "md5": "fb410789032833ccb459d6e29884fbdf",
-  "sha256": "1cd814f3db9428b6d45a2db4eef6d5ae940b65f716be304b8ce63202a4abd61e",
+  "md5": "8d38662f9c8e1122e554da7a3f6adf08",
+  "sha256": "f13696165b5a6dcfba3ec72b67828bf2909104c79ba918e401408c62e735eca0",
   "minVersionCode": 1,
-  "apk": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.57/MazdaCommand_0.57.apk",
+  "apk": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.58/MazdaCommand_0.58.apk",
   "mirrors": {
-    "github": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.57/MazdaCommand_0.57.apk",
-    "gitee": "https://gitee.com/gslncxyzmp4/mazda-command-release/raw/master/MazdaCommand_0.57.apk"
+    "github": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.58/MazdaCommand_0.58.apk",
+    "gitee": "https://gitee.com/gslncxyzmp4/mazda-command-release/raw/master/MazdaCommand_0.58.apk"
   },
-  "notes": "0.57 更新：\nrelease: 0.57 无感协议栈对齐原厂（0x84/0x07 0x13/type7 绑定配对/type4·8/devPepsConfig）\n\n更新说明：\n1. 0x84 完整应答：0x01 解析解/闭锁距离与 model_auto_checked/model_hand_lock/model_hand_unlock/解锁保护位；0x02 按 raw[5] 判成功失败，成功回写待确认距离；新增 onPkeAck 回调。\n2. 0x07 0x13 校准上报：进度/解锁距离/闭锁距离（raw[4]+6）；校准中到 100 自动下发 type4 写入；onPkeSetup 回调。\n3. type7 绑定/解绑/释放/读参数：绑定解绑 1s 后反射 createBond/removeBond 请求系统配对；仅绑定时本地按车存 MAC、解绑删除；退出/切车前自动发释放凭证；9s 兜底与自动开关只认无感绑定记录。\n4. type4 I/J 9 字节参数帧（自动/手动模式 option 100/4 与 6+0x40/0x20）、type8 D 13 字节记录帧。\n5. POST /car/devPepsConfig read/write，value 为 Arrays.toString 格式；index 按数组顺序重写、255 占位保留。\n6. 新增 PkePepsProtocolTest；全量单测 142 条连续两遍通过。"
+  "notes": "0.58 更新：\nrelease: 0.58 解除启动/后备箱车况门控 · 原厂逐行复核修复\n\n更新说明：\n1. 按用户要求解除 App 侧车况门控：发动机启动不校验是否锁车、后备箱不校验是否解锁，点击即下发 start/trunk_toggle 等命令，由云端/车辆端决定是否执行；仅保留原厂 1.5 秒同组防连点。\n2. 代码与 docs/控车免车况门控约定.md 单独备注该约定，后续 3D 控车区/小组件/侧边栏等新 UI 沿用，不得重新加回锁状态拦截。\n3. 对照原厂 AOD 0.1.89 复核修复：无感配置下标、认证短帧处理、userId 不 trim、PKE 写入顺序、连接地址赋值时机、绑定 MAC 精确比较、0x05 切片去重、WS 首连认证判定、踢下线文案、删/转让车解绑无感与清会话、借车无蓝牙授权关自动连接、响应提示只取 message。\n4. 全量单元与模拟测试 23 套件 142 项连续两遍通过（全本地，不连真实账号、不控车）。"
 }
