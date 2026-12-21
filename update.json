@@ -1,15 +1,15 @@
 {
-  "versionName": "0.60",
-  "versionCode": 24,
+  "versionName": "0.63",
+  "versionCode": 27,
   "publishedAt": "2026-12-21",
-  "size": 3516968,
-  "md5": "2d832a75b117a7158ebc3822a18c2225",
-  "sha256": "2d2146cea08e1cde7a0213f3d3198076ca3dd74eaaab05b9c223ce762353b71c",
+  "size": 3533356,
+  "md5": "dffbc6416ee9f972efffe2911868104a",
+  "sha256": "bb940da61cac7bafb99bcfb2b4a8c2dc54119cc9b85bc4bedeb0a9172d8f985c",
   "minVersionCode": 1,
-  "apk": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.60/MazdaCommand_0.60.apk",
+  "apk": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.63/MazdaCommand_0.63.apk",
   "mirrors": {
-    "github": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.60/MazdaCommand_0.60.apk",
-    "gitee": "https://gitee.com/gslncxyzmp4/mazda-command-release/raw/master/MazdaCommand_0.60.apk"
+    "github": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.63/MazdaCommand_0.63.apk",
+    "gitee": "https://gitee.com/gslncxyzmp4/mazda-command-release/raw/master/MazdaCommand_0.63.apk"
   },
-  "notes": "0.60 更新：\nrelease: 0.60 全量控车指令（空调/座椅/方向盘/洗修 + 蓝牙 11-17 + 云端 boot_time）\n\n更新说明：\n1. 补齐全部控车字面量：洗修 repair_on/off、空调 auto/close/reverse_ac_mode/add_winds/reduce_winds/switch_blowing_mode/engine_ac、温度 set_LF_temp、座椅 seat_ctrl、方向盘 steering_wheel_open/close；蓝牙 id 1-8、11-17 逐字节对齐原厂 i.g。\n2. 云端 /car/ctrl 的 boot_time 规则对齐原厂：start 5-40 分钟、温度 Double、座椅 4 字节 long（0..0xFFFFFFFF）、空调无参类与方向盘 0、基础与洗修不传。\n3. 修复温度 Double 序列化与负数拦截、座椅参数范围校验与规范十进制输出。\n4. 新增 FullCtrlCommandTest；全量单元与模拟测试 25 套件 148 项连续两遍通过。"
+  "notes": "0.63 更新：\nrelease: 0.63 全量逐行对照原厂复核修复（数据/网络/蓝牙/借车账号界面）\n\n对照 AOD 0.1.89 逐行复核并修复：云端解析与错误文案、围栏/借车/账号/车辆校验与文案、PKE 参数写入/模式/绑定流程、策略模块与测试；本地 JVM 单测 165/165 通过。"
 }
