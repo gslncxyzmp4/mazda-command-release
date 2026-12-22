@@ -1,15 +1,15 @@
 {
-  "versionName": "0.65",
-  "versionCode": 29,
+  "versionName": "0.66",
+  "versionCode": 30,
   "publishedAt": "2026-12-22",
-  "size": 24547908,
-  "md5": "5b453127fd34303dafa80f7d1d6867e0",
-  "sha256": "593766bc9cb4aac89803efd1f32f8114a1b0f50bd855d6982897fc64a3c83621",
+  "size": 24638460,
+  "md5": "7d2e386ddd730614ab206c3da44ebcaf",
+  "sha256": "2430af1cdba68a50c26714eac53b87211be97ae318ca26a809c5dca5e54004dd",
   "minVersionCode": 1,
-  "apk": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.65/MazdaCommand_0.65.apk",
+  "apk": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.66/MazdaCommand_0.66.apk",
   "mirrors": {
-    "github": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.65/MazdaCommand_0.65.apk",
-    "gitee": "https://gitee.com/gslncxyzmp4/mazda-command-release/releases/download/v0.65/MazdaCommand_0.65.apk"
+    "github": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.66/MazdaCommand_0.66.apk",
+    "gitee": "https://gitee.com/gslncxyzmp4/mazda-command-release/releases/download/v0.66/MazdaCommand_0.66.apk"
   },
-  "notes": "0.65 更新：\nrelease: 0.65 行程页重排为两块玻璃卡 · 定位页定版（原生大地图 + 实时天气 + 导航） · 关于页接口密钥\n\n新增\n- 定位页按 macOS / Liquid Glass 规范定版为单张位置卡：原生地图放大至 340dp（横屏 270dp），新增车辆位置大头针与全屏查看，复用原有高德普通图/卫星图/路况瓦片、2–18 级缩放、拖动与双指捏合、深色主题夜间滤镜与半透明液态玻璃控件。\n- 定位页信息区：地址、最后位置时间、当日详细天气（温度 / 天气 / 风向风力 / 湿度 / 今日高低温），点一下天气行以 360ms 平滑动画展开未来多日预报（日期 / 星期 / 天气 / 高低温），再点收起；只保留「导航到车辆位置」主按钮，点击弹出高德 / 百度 / 腾讯地图选择（未安装时给出原厂提示），轨迹按钮已去掉。\n- 天气双数据源：默认留空使用公共高德天气（内置 Web 服务 Key，先逆地理取 adcode 再查天气，4 天预报）；在「关于 → 接口密钥」填写个人和风天气 Key 后自动切换和风（now + 7d，最多展示 5 天预报），两套结构统一；内存缓存 30 分钟，下拉刷新 / Dock 刷新钮强制重拉。\n- 「关于 → 接口密钥」二级页：可分别填写地图 API Key（高德 JS/地图 Key，用于原生地图底图瓦片）与和风天气 API Key；默认公共、填了用个人、清空并恢复默认；仅保存在本机私有偏好文件 mazda_api_keys，保存用同步落盘（commit），划掉后台重开、清缓存、退出登录及同签名覆盖安装升级后 Key 均保留；更换地图 Key 自动清瓦片缓存、更换天气 Key 自动清天气缓存。\n- 定位页横屏分栏：左栏位置卡、右栏「位置详情」（所在地址 / 最后定位 / 经纬度 / 定位来源 / 今日天气 / 风力湿度），跟随浅色 / 深色主题；借车授权过期时给出不可查看位置提示。\n\n调整\n- 行程页按 macOS / Liquid Glass 规范重排为两块主容器（均为 PrismGlassCard，跟随「卡片液态玻璃」「卡片不透明度」「液态玻璃」滑块联动）：① 月度总览卡合并月份切换、本月里程主数字、日均里程 / 行驶天数 / 平均时速、本月最高时速与每日里程日期条（选中日期自动滚入可见区）；② 当日分组卡合并 4 项当日概览平铺 + 行内行程列表（细分隔线、起终点时间轴、右侧查看/删除），展开区指标改平铺一行并保留「当日最高时速 · 全天统计 · 云端」与唯一内嵌轨迹地图，不再嵌套多层小卡。\n- 行程页深浅色统一：数字使用主题墨色，蓝色只保留给选中日期与查看/收回，红色只给删除；标签、分隔线、日期胶囊与地图均随浅色 / 深色主题对调；删除二次确认（左确定右否）、360ms 展开/收起动画、缓存与底部说明全部保留。\n- 设置页移除接口密钥分组，恢复为纯外观偏好（主题 / 强调色 / 壁纸 / 声音震动 / 液态玻璃双滑杆 / 卡片液态玻璃）；接口密钥入口统一收进「关于」页。\n\n修复\n- 定位页此前仅为「位置模块待接入」占位卡片，现已接入真实 /car/location 数据与原生地图，并在进入页面时按需拉取一次位置（原厂位置页按需请求）。\n- 修复高德 weatherInfo 的 forecasts 数组结构解析（casts 位于 forecasts[0]），补全逐日预报与今日高低温；修复地图缓存 Key 写死导致填写个人 Key 不生效的问题，瓦片源改为实时读取 ApiKeyStore。\n- 天气解析容错：和风 401/403 提示「天气 Key 无效」、429 提示「天气调用超限」；高德非成功状态提示「天气 Key 无效 / 天气暂不可用」；无坐标、无定位时给出对应占位文案而不崩溃。\n\n测试\n- 本地 JVM 单元测试扩展至 217 个用例全部通过（新增天气解析 / 多日预报 / 日期标签 / 高德 adcode / 错误文案 / Key 默认值等 7 条用例；全部本地 Fake/Mock 运行，不连接真实账号与车辆）。"
+  "notes": "0.66 更新：\nrelease: 0.66 行程默认最新有数据月份 · 天气实况与24小时常驻 · 导航与全屏地图修复 · 弹窗统一磨砂\n\n新增\n- 定位页天气补全体感温度、风力湿度、空气质量；填写个人和风 Key 时增加 24 小时逐小时预报（常驻当前天气下方横向滚动）与 AQI。\n- 导航弹窗横向排列高德/百度/腾讯并使用内置官方应用图标；唤起 URI 逐字对齐旧版，直接 startActivity 拉起，修复三个地图全提示未安装。\n- 定位页横屏分栏重排：左栏满高地图，右栏位置详情 + 导航按钮可滚动。\n\n调整\n- 天气默认只走高德公共天气（forecasts + 默认实况两次合并）；填写个人和风 Key 才走和风（now + 7d + 24h + 空气质量）。\n- 竖屏下拉刷新与横屏 Dock 刷新钮联动定位页：位置与天气一起强制刷新。\n- 行程页默认自动定位最近有数据的月份（最多回看 3 个月），默认选中该月有里程的最后一天；手动切月后尊重手动选择。\n\n修复\n- 行程空月份「请重试」：v3 失败自动回退 v2，HTTP 500 空包 / 400 无记录 / 空解析按无数据兜底。\n- 修复行程默认停在无数据 12 月：空月份被当成成功空数据后不再回退的问题。\n- 全屏地图真正铺到状态栏/导航栏下方：修复 Compose 1.7 DialogWindowProvider 窗口查找失败导致贴边从未生效；控件仍按系统栏内边距保持原位。\n- 全工程弹窗统一固定半透明磨砂底板，不跟随全局透明度/磨砂滑杆。\n- 修复高德天气实况显示 --：extensions=all 无 lives，补拉默认实况接口合并。\n\n测试\n- 本地 JVM 单元测试 224 个用例全部通过（本地 Fake/Mock，不连接真实账号与车辆）。"
 }
