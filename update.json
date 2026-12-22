@@ -1,15 +1,15 @@
 {
-  "versionName": "0.66",
-  "versionCode": 30,
+  "versionName": "0.67",
+  "versionCode": 31,
   "publishedAt": "2026-12-22",
-  "size": 24638460,
-  "md5": "7d2e386ddd730614ab206c3da44ebcaf",
-  "sha256": "2430af1cdba68a50c26714eac53b87211be97ae318ca26a809c5dca5e54004dd",
+  "size": 25315208,
+  "md5": "a24190845baf32305a6c9cffb5bf1d97",
+  "sha256": "bdd8c9fb556f48b21f6147643093ce6960734bdd99aae81345c1a7f1bd17ee11",
   "minVersionCode": 1,
-  "apk": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.66/MazdaCommand_0.66.apk",
+  "apk": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.67/MazdaCommand_0.67.apk",
   "mirrors": {
-    "github": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.66/MazdaCommand_0.66.apk",
-    "gitee": "https://gitee.com/gslncxyzmp4/mazda-command-release/releases/download/v0.66/MazdaCommand_0.66.apk"
+    "github": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.67/MazdaCommand_0.67.apk",
+    "gitee": "https://gitee.com/gslncxyzmp4/mazda-command-release/releases/download/v0.67/MazdaCommand_0.67.apk"
   },
-  "notes": "0.66 更新：\nrelease: 0.66 行程默认最新有数据月份 · 天气实况与24小时常驻 · 导航与全屏地图修复 · 弹窗统一磨砂\n\n新增\n- 定位页天气补全体感温度、风力湿度、空气质量；填写个人和风 Key 时增加 24 小时逐小时预报（常驻当前天气下方横向滚动）与 AQI。\n- 导航弹窗横向排列高德/百度/腾讯并使用内置官方应用图标；唤起 URI 逐字对齐旧版，直接 startActivity 拉起，修复三个地图全提示未安装。\n- 定位页横屏分栏重排：左栏满高地图，右栏位置详情 + 导航按钮可滚动。\n\n调整\n- 天气默认只走高德公共天气（forecasts + 默认实况两次合并）；填写个人和风 Key 才走和风（now + 7d + 24h + 空气质量）。\n- 竖屏下拉刷新与横屏 Dock 刷新钮联动定位页：位置与天气一起强制刷新。\n- 行程页默认自动定位最近有数据的月份（最多回看 3 个月），默认选中该月有里程的最后一天；手动切月后尊重手动选择。\n\n修复\n- 行程空月份「请重试」：v3 失败自动回退 v2，HTTP 500 空包 / 400 无记录 / 空解析按无数据兜底。\n- 修复行程默认停在无数据 12 月：空月份被当成成功空数据后不再回退的问题。\n- 全屏地图真正铺到状态栏/导航栏下方：修复 Compose 1.7 DialogWindowProvider 窗口查找失败导致贴边从未生效；控件仍按系统栏内边距保持原位。\n- 全工程弹窗统一固定半透明磨砂底板，不跟随全局透明度/磨砂滑杆。\n- 修复高德天气实况显示 --：extensions=all 无 lives，补拉默认实况接口合并。\n\n测试\n- 本地 JVM 单元测试 224 个用例全部通过（本地 Fake/Mock，不连接真实账号与车辆）。"
+  "notes": "0.67 更新：\n新增\n- 原生桌面小组件：自绘液态玻璃卡片，支持深浅色与通透度/色散调节；车锁、启动、寻车、后备箱四按钮直连云端，15 分钟周期刷新、手动刷新与 App 前台同步。\n- 小组件全屏编辑器：独立横屏页面，元素可拖动/缩放/隐藏/调字号，自动吸附对齐；支持阿特兹 6 色车图与相册选照片，改动实时同步桌面。\n- 车辆管理新增「车辆设置」：按原厂读取六项配置（锁车升窗、P档落锁、熄火解锁、行车落锁、启动鸣叫、熄火鸣叫），用设置页统一开关，提交按原厂格式写回云端。\n- 定位页拆分为「地图/定位/导航」大卡与独立天气卡，天气图标按真实天气配色。\n调整\n- 小组件文字统一细体主墨色，续航与油量拆成两个独立元素；底部按钮去掉多余托盘与圆形边框，玻璃底简化为干净淡白磨砂。\n- 车辆油耗文字统一墨色；刷新按钮点击即显示「刷新中…」，成功/失败均有反馈。\n修复\n- 修复点「编辑布局」退回「我的」页；车况时间显示成纯数字时间戳；桌面小组件地址显示不全；红减号被选框线遮挡、拖动边界过大、车型车牌挤一行、油量重复显示等问题。"
 }
