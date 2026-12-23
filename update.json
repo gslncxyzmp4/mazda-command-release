@@ -9,7 +9,7 @@
   "apk": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.68/MazdaCommand_0.68.apk",
   "mirrors": {
     "github": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.68/MazdaCommand_0.68.apk",
-    "gitee": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.68/MazdaCommand_0.68.apk"
+    "gitee": "https://gitee.com/gslncxyzmp4/mazda-command-release/releases/download/v0.68/MazdaCommand_0.68.apk"
   },
-  "notes": "0.68 更新：\nfix(ota): 码云附件先传后删，上传失败降级不阻塞发布"
+  "notes": "0.68 更新：全界面实时液态玻璃 · 控车盘重建 · 弹窗统一 · 车辆配置与体验修复\n\n新增\n- 卡片与弹窗接入真实背景模糊：按屏幕位置采样背后壁纸的预模糊图层，浅色主题遇深色壁纸自动切换深色玻璃 + 浅色文字。\n- 控车盘按定版视觉重建：中央启动钮 + 四块抱圆按钮（车锁 / 车窗 / 寻车 / 后备箱），按钮组与上方 3D 卡片两侧对齐，四个图标按实际视觉大小统一。\n- 桌面小组件高风险控车（解锁 / 启动 / 打开后备箱）前增加系统指纹确认弹窗。\n- 开屏期间后台预热行程缓存；设置页新增卡片液态玻璃总开关与透明度 / 磨砂度双滑杆（只调卡片，Dock 与选中胶囊保持透明）。\n\n调整\n- 卡片背景模糊逐帧实时跟随：上下滑动、左右翻页、抽屉、二级 / 三级页推入返回、横屏分栏滚动与下拉刷新均实时重绘。\n- 横屏分栏右侧滚动区铺到状态栏后方并自然淡出；横屏左右比例重新分配，3D 展示区更大。\n- 所有确认 / 输入 / 选择 / 控车弹窗统一为实时液态玻璃底板，统一字号、按钮高度、圆角与按压回弹。\n- 去除卡片内缩细线框与边缘折射带；行程页数据来源注释字号调大调粗。\n\n修复\n- 修复部分账号 / 车辆读取不到车辆配置的问题（devid 兜底与合并保护）。\n- 修复浅色主题搭配深色壁纸时文字看不清、卡片发灰的问题。\n- 修复滚动或切页时卡片背景模糊迟滞、错位与卡片内细线框问题。\n- 修复控车二次弹窗透字、退场期间可重复点击下发指令的问题。"
 }
