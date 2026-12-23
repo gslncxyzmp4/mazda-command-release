@@ -1,15 +1,14 @@
 {
-  "versionName": "0.67",
-  "versionCode": 31,
-  "publishedAt": "2026-12-22",
-  "size": 25315208,
-  "md5": "a24190845baf32305a6c9cffb5bf1d97",
-  "sha256": "bdd8c9fb556f48b21f6147643093ce6960734bdd99aae81345c1a7f1bd17ee11",
+  "versionName": "0.68",
+  "versionCode": 32,
+  "publishedAt": "2026-12-23",
+  "size": 25804229,
+  "md5": "dc8876957a225a9660a161ff880e4cab",
+  "sha256": "9f6e27c10767c1047f5ae6bc23afe59e2d217d463d344a9a47d6b39b46ae3754",
   "minVersionCode": 1,
-  "apk": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.67/MazdaCommand_0.67.apk",
+  "apk": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.68/MazdaCommand_0.68.apk",
   "mirrors": {
-    "github": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.67/MazdaCommand_0.67.apk",
-    "gitee": "https://gitee.com/gslncxyzmp4/mazda-command-release/releases/download/v0.67/MazdaCommand_0.67.apk"
+    "github": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.68/MazdaCommand_0.68.apk"
   },
-  "notes": "0.67 更新：\n新增\n- 原生桌面小组件：自绘液态玻璃卡片，支持深浅色与通透度/色散调节；车锁、启动、寻车、后备箱四按钮直连云端，15 分钟周期刷新、手动刷新与 App 前台同步。\n- 小组件全屏编辑器：独立横屏页面，元素可拖动/缩放/隐藏/调字号，自动吸附对齐；支持阿特兹 6 色车图与相册选照片，改动实时同步桌面。\n- 车辆管理新增「车辆设置」：按原厂读取六项配置（锁车升窗、P档落锁、熄火解锁、行车落锁、启动鸣叫、熄火鸣叫），用设置页统一开关，提交按原厂格式写回云端。\n- 定位页拆分为「地图/定位/导航」大卡与独立天气卡，天气图标按真实天气配色。\n调整\n- 小组件文字统一细体主墨色，续航与油量拆成两个独立元素；底部按钮去掉多余托盘与圆形边框，玻璃底简化为干净淡白磨砂。\n- 车辆油耗文字统一墨色；刷新按钮点击即显示「刷新中…」，成功/失败均有反馈。\n修复\n- 修复点「编辑布局」退回「我的」页；车况时间显示成纯数字时间戳；桌面小组件地址显示不全；红减号被选框线遮挡、拖动边界过大、车型车牌挤一行、油量重复显示等问题。"
+  "notes": "0.68 更新：全界面实时液态玻璃 · 控车盘重建 · 弹窗统一 · 车辆配置与体验修复\n\n新增\n- 卡片与弹窗接入真实背景模糊：按屏幕位置采样背后壁纸的预模糊图层，浅色主题遇深色壁纸自动切换深色玻璃 + 浅色文字。\n- 控车盘按定版视觉重建：中央启动钮 + 四块抱圆按钮（车锁 / 车窗 / 寻车 / 后备箱），按钮组与上方 3D 卡片两侧对齐，四个图标按实际视觉大小统一。\n- 桌面小组件高风险控车（解锁 / 启动 / 打开后备箱）前增加系统指纹确认弹窗。\n- 开屏期间后台预热行程缓存；设置页新增卡片液态玻璃总开关与透明度 / 磨砂度双滑杆（只调卡片，Dock 与选中胶囊保持透明）。\n\n调整\n- 卡片背景模糊逐帧实时跟随：上下滑动、左右翻页、抽屉、二级 / 三级页推入返回、横屏分栏滚动与下拉刷新均实时重绘。\n- 横屏分栏右侧滚动区铺到状态栏后方并自然淡出；横屏左右比例重新分配，3D 展示区更大。\n- 所有确认 / 输入 / 选择 / 控车弹窗统一为实时液态玻璃底板，统一字号、按钮高度、圆角与按压回弹。\n- 去除卡片内缩细线框与边缘折射带；行程页数据来源注释字号调大调粗。\n\n修复\n- 修复部分账号 / 车辆读取不到车辆配置的问题（devid 兜底与合并保护）。\n- 修复浅色主题搭配深色壁纸时文字看不清、卡片发灰的问题。\n- 修复滚动或切页时卡片背景模糊迟滞、错位与卡片内细线框问题。\n- 修复控车二次弹窗透字、退场期间可重复点击下发指令的问题。"
 }
