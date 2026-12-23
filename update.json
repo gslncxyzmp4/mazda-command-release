@@ -1,15 +1,15 @@
 {
-  "versionName": "0.70",
-  "versionCode": 34,
+  "versionName": "0.71",
+  "versionCode": 35,
   "publishedAt": "2026-12-23",
   "size": 26855882,
-  "md5": "11f220be88a1d765dc4a0ac4d6a10e8c",
-  "sha256": "ee7f790b7b5dcc1519c4419a87766ea15598e77f5626be3f960737557e0fe001",
+  "md5": "ececeb9c54931b8180b2bd3b4c95baff",
+  "sha256": "6a9940735bdc9e933e104c00b9035bc52dfb3d629efadcc63dbe6f94592707b3",
   "minVersionCode": 1,
-  "apk": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.70/MazdaCommand_0.70.apk",
+  "apk": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.71/MazdaCommand_0.71.apk",
   "mirrors": {
-    "github": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.70/MazdaCommand_0.70.apk",
-    "gitee": "https://gitee.com/gslncxyzmp4/mazda-command-release/releases/download/v0.70/MazdaCommand_0.70.apk"
+    "github": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.71/MazdaCommand_0.71.apk",
+    "gitee": "https://gitee.com/gslncxyzmp4/mazda-command-release/releases/download/v0.71/MazdaCommand_0.71.apk"
   },
-  "notes": "0.70 更新：\nrelease: 0.70 侧边栏与弹窗焕新 · 控车盘按键全接入 · 切车全量联动 · 折叠屏与 Android 17 适配\n\n新增\n- 控车盘五个按键全部接入真实控车命令：车锁（锁车 / 解锁）、车窗（一键升窗 / 一键降窗）、寻车、后备箱、启动 / 熄火；统一出口自动选通道，蓝牙已认证优先走蓝牙，未连接走云端，成功后按动作结果提示。\n- 启动钮完整流程：状态灯与 START / READY / STOP 跟随实时车况变化；熄火或通电未着车时，短按选时长启动、长按 2 秒 + 3 秒倒计时启动；发动机运转时短按不动作、长按 2 秒熄火；长按启动成功后若车门仍锁定会自动补发解锁（短按不触发）；取消「必须锁车才能启动」「必须解锁才能开后备箱」的界面限制。\n- 切换车辆后全量联动：当前车实时车况与 WS / 轮询、命令与回执状态、蓝牙会话与无钥匙感应状态、定位天气、行程、油耗、桌面小组件均按新车重建或隔离，不再残留旧车数据。\n- 侧边栏信息中心：顶部两行车名按字数自适应 +「车辆切换」胶囊（单车也显示，macOS 风格选择弹层）、车牌与更新时间分列；两列六项统计（总里程 / 蓄电池 / 车外温度、续航 / 油量 / 车内温度），续航点按可设油耗并同步小组件；连接状态三点等分并预留蓝牙信号位。\n- OPPO 折叠屏与阔折叠适配：展开态与阔折叠自动分栏或限宽居中；半折叠时页面、Dock、侧栏、二级页与弹窗自动避让折痕区域。\n- Android 17 / ColorOS 17 兼容：CameraX 1.4.2（原生库 16KB 页对齐）、关闭 ColorOS 兼容强制模式、扫码与手表配对相机预览随屏幕方向旋转、充值支付 WebView 横竖屏切换保持页面与支付流程。\n\n调整\n- 全部弹窗统一为锁车弹窗同款液态玻璃动效与实时模糊底板，预约启动、电子围栏、车辆选择、品牌 / 4S 选择等原生透明弹窗全部替换。\n- 侧边栏改为实时液态玻璃渲染：面板内裁剪无矩形线框；左右卡片共用缩放 / 缩进 / 圆角 / 动画进度，滑动时上下边缘严格对齐并整体避让状态栏；统计区标签左对齐、数字居中、单位右对齐。\n- 「我」页及二级、三级页面行高改为自适应（最小 56dp，长副标题两行省略）；全站左右留白统一 20dp（设置页保持原样）。\n- 车辆管理菜单重新编排，设备与 SIM 信息并入「查看车辆」页并取消独立入口；预约启动「注意」提示改为只弹一次并持久化。\n- 状态刷新提速：HTTP /car/status 轮询由 8 秒缩短为 4 秒（保留 WS 实时推送与命令后 4 秒校准）；「蓝牙与无感」按官方名称改为「无钥匙感应」。\n\n修复\n- 预约启动提示每次进入重复弹出、原生弹窗透明无底板的问题。\n- 切车后旧车车况、命令状态、蓝牙回执与天气短暂残留的问题。\n- 侧边栏顶部与状态栏叠加、左右滑动上下边缘不齐、统计数字与单位拥挤、车名被更新时间遮挡的问题。\n- 「我」页与二三级页行高过密、长副标题被截断的问题；充值页横竖屏切换错位或丢失支付流程的问题。"
+  "notes": "0.71 更新：\n重发优化版 · 更新说明排版修正\n\n调整\n- OTA 更新说明自动去除提交前缀，不再重复版本标题行，更新日志更整洁。\n- 重新云编译并分发 0.71（versionCode 35），功能与界面延续 0.70 全部内容：\n  · 控车盘五键接入真实命令（蓝牙优先 / 云端兜底）、启动长短按与自动解锁\n  · 切车后车况、命令、蓝牙、天气、行程、油耗与小组件全量联动\n  · 侧边栏实时液态玻璃与两列六项统计、车辆切换胶囊、无钥匙感应\n  · 弹窗统一锁车同款液态玻璃动效、二三级页自适应行高\n  · OPPO 折叠屏 / 阔折叠适配、Android 17 / ColorOS 17 兼容\n  · /car/status 轮询缩短为 4 秒"
 }
