@@ -1,15 +1,15 @@
 {
-  "versionName": "0.71",
-  "versionCode": 35,
-  "publishedAt": "2026-12-23",
-  "size": 26855882,
-  "md5": "ececeb9c54931b8180b2bd3b4c95baff",
-  "sha256": "6a9940735bdc9e933e104c00b9035bc52dfb3d629efadcc63dbe6f94592707b3",
+  "versionName": "0.72",
+  "versionCode": 36,
+  "publishedAt": "2026-12-24",
+  "size": 26872270,
+  "md5": "56d0a1d0e4e4894b9b4954b62828e43f",
+  "sha256": "4991dab0e7d428c8f4a733a2ce0b0401ee9708851dddb0a0011fab9be848e87c",
   "minVersionCode": 1,
-  "apk": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.71/MazdaCommand_0.71.apk",
+  "apk": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.72/MazdaCommand_0.72.apk",
   "mirrors": {
-    "github": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.71/MazdaCommand_0.71.apk",
-    "gitee": "https://gitee.com/gslncxyzmp4/mazda-command-release/releases/download/v0.71/MazdaCommand_0.71.apk"
+    "github": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.72/MazdaCommand_0.72.apk",
+    "gitee": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.72/MazdaCommand_0.72.apk"
   },
-  "notes": "0.71 更新：\n重发优化版 · 更新说明排版修正\n\n调整\n- OTA 更新说明自动去除提交前缀，不再重复版本标题行，更新日志更整洁。\n- 重新云编译并分发 0.71（versionCode 35），功能与界面延续 0.70 全部内容：\n  · 控车盘五键接入真实命令（蓝牙优先 / 云端兜底）、启动长短按与自动解锁\n  · 切车后车况、命令、蓝牙、天气、行程、油耗与小组件全量联动\n  · 侧边栏实时液态玻璃与两列六项统计、车辆切换胶囊、无钥匙感应\n  · 弹窗统一锁车同款液态玻璃动效、二三级页自适应行高\n  · OPPO 折叠屏 / 阔折叠适配、Android 17 / ColorOS 17 兼容\n  · /car/status 轮询缩短为 4 秒"
+  "notes": "0.72 更新：\n侧边栏下拉切车与质感收尾 · 更新日志折叠提速 · 天气地名只到市区"
 }
