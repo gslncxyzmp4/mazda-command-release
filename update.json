@@ -9,7 +9,7 @@
   "apk": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.73/MazdaCommand_0.73.apk",
   "mirrors": {
     "github": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.73/MazdaCommand_0.73.apk",
-    "gitee": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.73/MazdaCommand_0.73.apk"
+    "gitee": "https://gitee.com/gslncxyzmp4/mazda-command-release/releases/download/v0.73/MazdaCommand_0.73.apk"
   },
   "notes": "0.73 更新：\n弹窗与更新日志实时玻璃统一 · 侧栏/启动钮/转场细节修复"
 }
