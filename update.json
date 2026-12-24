@@ -9,7 +9,7 @@
   "apk": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.74/MazdaCommand_0.74.apk",
   "mirrors": {
     "github": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.74/MazdaCommand_0.74.apk",
-    "gitee": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.74/MazdaCommand_0.74.apk"
+    "gitee": "https://gitee.com/gslncxyzmp4/mazda-command-release/releases/download/v0.74/MazdaCommand_0.74.apk"
   },
-  "notes": "0.74 更新：\n修复覆盖安装后首次打开闪退 · 崩溃采集提前到 Application"
+  "notes": "0.74 更新：\n修复覆盖安装后首次打开闪退 · 崩溃日志覆盖更早启动阶段"
 }
