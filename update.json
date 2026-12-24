@@ -9,7 +9,7 @@
   "apk": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.76/MazdaCommand_0.76.apk",
   "mirrors": {
     "github": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.76/MazdaCommand_0.76.apk",
-    "gitee": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.76/MazdaCommand_0.76.apk"
+    "gitee": "https://gitee.com/gslncxyzmp4/mazda-command-release/releases/download/v0.76/MazdaCommand_0.76.apk"
   },
   "notes": "0.76 更新：\n版本号升级（OTA 原 0.75 内容不变）"
 }
