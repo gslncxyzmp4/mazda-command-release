@@ -9,7 +9,7 @@
   "apk": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.79/MazdaCommand_0.79.apk",
   "mirrors": {
     "github": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.79/MazdaCommand_0.79.apk",
-    "gitee": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.79/MazdaCommand_0.79.apk"
+    "gitee": "https://gitee.com/gslncxyzmp4/mazda-command-release/releases/download/v0.79/MazdaCommand_0.79.apk"
   },
   "notes": "0.79 更新：\n小组件车图手选优先、跨车型即时生效，修复布局编辑落盘"
 }
