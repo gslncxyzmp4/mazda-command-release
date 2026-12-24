@@ -9,7 +9,7 @@
   "apk": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.78/MazdaCommand_0.78.apk",
   "mirrors": {
     "github": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.78/MazdaCommand_0.78.apk",
-    "gitee": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.78/MazdaCommand_0.78.apk"
+    "gitee": "https://gitee.com/gslncxyzmp4/mazda-command-release/releases/download/v0.78/MazdaCommand_0.78.apk"
   },
   "notes": "0.78 更新：\n小组件车图按车型自动适配 · 原厂车型车图 49 张 · 新增马三昂克赛拉 6 色"
 }
