@@ -1,15 +1,15 @@
 {
-  "versionName": "0.77",
-  "versionCode": 43,
+  "versionName": "0.78",
+  "versionCode": 44,
   "publishedAt": "2026-12-24",
-  "size": 26872290,
-  "md5": "3a17c7d6959472c30d4dd05d1d82fe80",
-  "sha256": "a6d8655908eb9bf78d93fc4be542e29fd56e5cc48529bb8ed3a9352b89586965",
+  "size": 28005662,
+  "md5": "eb135409686210c48e0767ad816f3520",
+  "sha256": "1d04b71d8d252ca20c00ace044bf1493d796e1aebf8983838515e0e34bce3246",
   "minVersionCode": 1,
-  "apk": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.77/MazdaCommand_0.77.apk",
+  "apk": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.78/MazdaCommand_0.78.apk",
   "mirrors": {
-    "github": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.77/MazdaCommand_0.77.apk",
-    "gitee": "https://gitee.com/gslncxyzmp4/mazda-command-release/releases/download/v0.77/MazdaCommand_0.77.apk"
+    "github": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.78/MazdaCommand_0.78.apk",
+    "gitee": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.78/MazdaCommand_0.78.apk"
   },
-  "notes": "0.77 更新：\nV2网络控车 · 车辆通道状态页 · 覆盖安装闪退与绑定设备号修复\n\n断蓝牙也能网络控车：锁车、解锁、寻车、启动、熄火、后备箱、车窗、空调、座椅、方向盘、洗修和预约立即执行统一走原厂同款 V2；查车况、定位、借车、围栏、账号、资料、SIM 继续走 V3，V3 明确失败才按规则降 V2，超时/断网/5xx/登录过期不重发。\n\n新增车辆管理 → 通道状态页，当前控车/车况/实时推送走哪条通道一眼可见，横屏、竖屏、折叠屏、深浅色和实时玻璃都适配。\n\n修复同版本覆盖安装恢复旧任务状态导致反复闪退：改为按安装包更新时间识别，重装后首次打开自动清旧状态；崩溃诊断提前到 Application 挂载，日志同时写文件和本地备份，带版本号与安装时间，首帧即弹窗并支持复制日志。\n\n修复查看车辆最后一行「绑定设备号」为空：兼容数字设备号，并用设备信息/车辆详情兜底；SIM 状态与设备信息改传设备名。\n\n蓝牙状态文案改为蓝牙已连接/未连接，信号格移到文字下方防错位。本地单元与仿真测试 290 项全部通过。"
+  "notes": "0.78 更新：\n小组件车图按车型自动适配 · 原厂车型车图 49 张 · 新增马三昂克赛拉 6 色"
 }
