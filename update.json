@@ -1,15 +1,15 @@
 {
-  "versionName": "0.83",
-  "versionCode": 49,
+  "versionName": "0.84",
+  "versionCode": 50,
   "publishedAt": "2026-12-26",
-  "size": 28187710,
-  "md5": "7d6c66897657509c0580597f5b0a9e4b",
-  "sha256": "3418ef63c7c823a9da0ea1ed6956ad88388597a3e45e2774d7dd4ed988bcbdda",
+  "size": 28188074,
+  "md5": "0f258682e4a41520b39886f01b9f31db",
+  "sha256": "f9ca626a57abc480b051de8d56a9f4bb163019206b0a26a82c8eb2322d51002c",
   "minVersionCode": 1,
-  "apk": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.83/MazdaCommand_0.83.apk",
+  "apk": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.84/MazdaCommand_0.84.apk",
   "mirrors": {
-    "github": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.83/MazdaCommand_0.83.apk",
-    "gitee": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.83/MazdaCommand_0.83.apk"
+    "github": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.84/MazdaCommand_0.84.apk",
+    "gitee": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.84/MazdaCommand_0.84.apk"
   },
-  "notes": "0.83 更新\n\n新增功能：\n1. 日志记录更全：蓝牙连接、断开、扫描、重连、认证过程都会写进运行日志。\n2. 运行日志保留 1000 条，时间精确到毫秒。\n3. 新增「导出 TXT」：在「使用说明与日志 → 展开日志」里点一下即可保存为 txt 文件。\n4. 靠近解锁的判定过程（停留时长、是否稳定、是否在接近）也会写入日志。\n\n操作方法：\n1. 覆盖安装后打开 App，进入「手机无感解锁」页。\n2. 之前校准过的，先点「清除校准」，再到「使用说明与日志」里点「清空日志」。\n3. 连续做 3 遍三档校准（近 0.3 米、中 3 米、远 8 米，每档测 2 回）。\n4. 校准完点「复制日志」或「导出 TXT」，把日志发回。\n5. 打开无感开关，设好解锁/锁车距离，按平时用车测试；测完再导出一次日志发回。"
+  "notes": "0.84 更新：\n三种省电模式：前台连云端，后台只留需要的蓝牙/无感 · 修复后台残留联网与无感失效\n\n新增：\n- 只用网络（蓝牙开关和无感都关）：只在打开 App 时连云端，退到后台后云端连接、轮询和保活全部停止。\n- 蓝牙控车（蓝牙开关开、无感关）：退到后台停云端但保持蓝牙连接，从多任务划掉 App 才断开并停止后台。\n- 蓝牙 + 无感：退到后台云端全停，只保留手机无感解锁，用蓝牙完成靠近判断、解锁/锁车、状态确认和本地提醒；重启并首次解锁后满足条件会自动拉起无感服务。\n\n修复：\n- 修复登录信息/车辆资料刷新后蓝牙车况被清空，导致无感不触发或确认失败的问题。\n- 修复退到后台后，锁车等操作 4 秒后仍会补发车况请求的问题。\n- 修复只收到空调状态时，云端推送的车锁/门窗/发动机状态被挡住不更新的问题。\n- 修复自动关闭蓝牙开关后，只用网络模式后台仍可能残留保活的问题。\n- 修复划掉任务后蓝牙 + 无感模式仍保留主界面后台进程的问题；后台无感只走蓝牙，不再走云端下发指令。"
 }
