@@ -1,15 +1,15 @@
 {
-  "versionName": "0.84",
-  "versionCode": 50,
+  "versionName": "0.85",
+  "versionCode": 51,
   "publishedAt": "2026-12-26",
-  "size": 28188074,
-  "md5": "0f258682e4a41520b39886f01b9f31db",
-  "sha256": "f9ca626a57abc480b051de8d56a9f4bb163019206b0a26a82c8eb2322d51002c",
+  "size": 28188078,
+  "md5": "fce1ea6fbb669708a3477943956d1893",
+  "sha256": "6503d60393fd1dd56d13deaaf75b996b633850ea1f62b726b93982bb989968ba",
   "minVersionCode": 1,
-  "apk": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.84/MazdaCommand_0.84.apk",
+  "apk": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.85/MazdaCommand_0.85.apk",
   "mirrors": {
-    "github": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.84/MazdaCommand_0.84.apk",
-    "gitee": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.84/MazdaCommand_0.84.apk"
+    "github": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.85/MazdaCommand_0.85.apk",
+    "gitee": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.85/MazdaCommand_0.85.apk"
   },
-  "notes": "0.84 更新：\n三种省电模式：前台连云端，后台只留需要的蓝牙/无感 · 修复后台残留联网与无感失效\n\n新增：\n- 只用网络（蓝牙开关和无感都关）：只在打开 App 时连云端，退到后台后云端连接、轮询和保活全部停止。\n- 蓝牙控车（蓝牙开关开、无感关）：退到后台停云端但保持蓝牙连接，从多任务划掉 App 才断开并停止后台。\n- 蓝牙 + 无感：退到后台云端全停，只保留手机无感解锁，用蓝牙完成靠近判断、解锁/锁车、状态确认和本地提醒；重启并首次解锁后满足条件会自动拉起无感服务。\n\n修复：\n- 修复登录信息/车辆资料刷新后蓝牙车况被清空，导致无感不触发或确认失败的问题。\n- 修复退到后台后，锁车等操作 4 秒后仍会补发车况请求的问题。\n- 修复只收到空调状态时，云端推送的车锁/门窗/发动机状态被挡住不更新的问题。\n- 修复自动关闭蓝牙开关后，只用网络模式后台仍可能残留保活的问题。\n- 修复划掉任务后蓝牙 + 无感模式仍保留主界面后台进程的问题；后台无感只走蓝牙，不再走云端下发指令。"
+  "notes": "0.85 更新：\n修复「清空日志」点了没反应、清不掉的问题\n\n修复：\n- 修复「手机无感解锁 → 使用说明与日志」里点「清空日志」后日志还在、清不掉的问题；现在点完会立刻清空并刷新列表。\n- 日志区的「展开/收起、复制日志、导出 TXT、清空日志」按钮加大了点击区域并加了淡底色，更容易点中。"
 }
