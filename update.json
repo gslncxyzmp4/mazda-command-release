@@ -1,15 +1,15 @@
 {
-  "versionName": "0.85",
-  "versionCode": 51,
-  "publishedAt": "2026-12-26",
+  "versionName": "0.86",
+  "versionCode": 52,
+  "publishedAt": "2026-12-27",
   "size": 28188078,
-  "md5": "fce1ea6fbb669708a3477943956d1893",
-  "sha256": "6503d60393fd1dd56d13deaaf75b996b633850ea1f62b726b93982bb989968ba",
+  "md5": "704ba32128c557c659630247ad193770",
+  "sha256": "d22e426d424275dec0b589a754f27cd983977ad508e88b215231fce61c1a2f17",
   "minVersionCode": 1,
-  "apk": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.85/MazdaCommand_0.85.apk",
+  "apk": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.86/MazdaCommand_0.86.apk",
   "mirrors": {
-    "github": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.85/MazdaCommand_0.85.apk",
-    "gitee": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.85/MazdaCommand_0.85.apk"
+    "github": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.86/MazdaCommand_0.86.apk",
+    "gitee": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.86/MazdaCommand_0.86.apk"
   },
-  "notes": "0.85 更新：\n修复「清空日志」点了没反应、清不掉的问题\n\n修复：\n- 修复「手机无感解锁 → 使用说明与日志」里点「清空日志」后日志还在、清不掉的问题；现在点完会立刻清空并刷新列表。\n- 日志区的「展开/收起、复制日志、导出 TXT、清空日志」按钮加大了点击区域并加了淡底色，更容易点中。"
+  "notes": "0.86 更新：\n修复日志较多时点「清空日志」没反应的问题\n\n修复：\\n- 修复「手机无感解锁 → 使用说明与日志」里日志较多时，点「清空日志」没反应、日志清不掉的问题；现在点完会立刻清空并显示“暂无日志”。\\n- 同时修复日志较多时卡片里其它按钮（展开/收起、复制日志、导出 TXT、清除校准等）点不动的问题。\\n\\n根因：卡片组件在布局层用 Modifier.clip(shape) 裁剪，内容很长（超过约 4096px）时裁剪层会让卡内子节点触摸命中失效；改为绘制阶段 clipPath 裁剪，观感不变且不影响触摸。补充界面模拟测试覆盖日志很多时的清空操作。"
 }
