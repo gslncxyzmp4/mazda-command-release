@@ -11,5 +11,5 @@
     "github": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.86/MazdaCommand_0.86.apk",
     "gitee": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.86/MazdaCommand_0.86.apk"
   },
-  "notes": "0.86 更新：\n修复日志较多时点「清空日志」没反应的问题\n\n修复：\\n- 修复「手机无感解锁 → 使用说明与日志」里日志较多时，点「清空日志」没反应、日志清不掉的问题；现在点完会立刻清空并显示“暂无日志”。\\n- 同时修复日志较多时卡片里其它按钮（展开/收起、复制日志、导出 TXT、清除校准等）点不动的问题。\\n\\n根因：卡片组件在布局层用 Modifier.clip(shape) 裁剪，内容很长（超过约 4096px）时裁剪层会让卡内子节点触摸命中失效；改为绘制阶段 clipPath 裁剪，观感不变且不影响触摸。补充界面模拟测试覆盖日志很多时的清空操作。"
+  "notes": "0.86 更新：\n修复日志较多时点「清空日志」没反应的问题\n\n修复：\n- 修复「手机无感解锁 → 使用说明与日志」里日志较多时，点「清空日志」没反应、日志清不掉的问题；现在点完会立刻清空并显示“暂无日志”。\n- 同时修复日志较多时卡片里其它按钮（展开/收起、复制日志、导出 TXT、清除校准等）点不动的问题。"
 }
