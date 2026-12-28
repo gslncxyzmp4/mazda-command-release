@@ -1,15 +1,15 @@
 {
-  "versionName": "0.89",
-  "versionCode": 59,
+  "versionName": "0.90",
+  "versionCode": 60,
   "publishedAt": "2026-12-28",
-  "size": 28204690,
-  "md5": "17bbd0d8be9cdac889eb00682a9fb7ad",
-  "sha256": "5f1ca72f34cad56f82c1025a25b060c11e8597a3b542285f4f66a4d932a543dc",
+  "size": 28288170,
+  "md5": "af81336793aa776a7165929423b3c1db",
+  "sha256": "93a68cce4ec699f2146b26b0fec53d7995023e85f4254b09210fcac6d9fb4efb",
   "minVersionCode": 1,
-  "apk": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.89/MazdaCommand_0.89.apk",
+  "apk": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.90/MazdaCommand_0.90.apk",
   "mirrors": {
-    "github": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.89/MazdaCommand_0.89.apk",
-    "gitee": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.89/MazdaCommand_0.89.apk"
+    "github": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.90/MazdaCommand_0.90.apk",
+    "gitee": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.90/MazdaCommand_0.90.apk"
   },
-  "notes": "0.89 更新：\n修复远程启动后上车提示未检测到钥匙（发动机运转期隔离蓝牙与无感）"
+  "notes": "0.90 更新：\n补全无感算法与链路提速、日志按天滚动与诊断包导出、权限与测试说明完善"
 }
