@@ -6,10 +6,10 @@
   "md5": "d58774bf85a2d0598c4aa186a24ee180",
   "sha256": "b4537d75702d0977e3885a060899ad5ba52cdc660473272751579dea7be11c5e",
   "minVersionCode": 1,
-  "apk": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.91/MazdaCommand_0.91.apk",
+  "apk": "https://gitee.com/gslncxyzmp4/mazda-command-release/releases/download/v0.91/MazdaCommand_0.91.apk",
   "mirrors": {
-    "github": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.91/MazdaCommand_0.91.apk",
-    "gitee": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.91/MazdaCommand_0.91.apk"
+    "github": "https://gitee.com/gslncxyzmp4/mazda-command-release/releases/download/v0.91/MazdaCommand_0.91.apk",
+    "gitee": "https://gitee.com/gslncxyzmp4/mazda-command-release/releases/download/v0.91/MazdaCommand_0.91.apk"
   },
   "notes": "0.91 更新：\n无感主页极简化：只留开关/校准/距离，其余功能收进更多二级弹窗，适配横屏折叠屏\n\n- 主页只保留总开关、状态与告警、无感解闭锁雷达（在雷达上拖调解锁/锁车距离）和「开始校准（约 2 分钟）」大按钮；校准默认走校准 v2 快速版，已校准后显示「重新校准」\n- 自动解锁、自动锁车、90 秒未开门自动回锁、锁屏时不自动解锁、锁车回差、传感器灵敏度、影子模式、5 个功能回退开关、传感器自检与运动识别授权、蓝牙三档旧校准、最近动作记录与日志回放，全部收进「更多 ⋯ → 高级与调试（测试 / 排障）」二级弹窗，功能一个未删，默认值按最优自动生效\n- 「使用说明与日志」改为二级弹窗：顶部只留三步怎么用，详细规则折叠在「查看详细规则（原理与排障）」里；保留运行日志展开/复制/导出 TXT/导出诊断包/清空日志/重新查看引导\n- 「临时暂停（洗车 / 代泊）」收进「更多 ⋯」菜单；「后台保活与权限」保留为主页一行可折叠摘要，直接显示通知/电池/自启动状态\n- 二级弹窗统一使用 RightPaneDialog：不压暗背景、点外部关闭；横屏自动收进右侧内容栏（不遮左侧雷达和 Dock），折叠屏半折叠自动避让铰链，竖屏/平板居中显示，内容独立滚动\n- 新手引导文案同步为「开总开关 → 开始校准 → 完成」；日志清空界面测试适配新入口「更多 ⋯ → 使用说明与日志」，全量 756 项单测通过"
 }
