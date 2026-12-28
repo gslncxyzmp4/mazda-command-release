@@ -1,15 +1,15 @@
 {
-  "versionName": "0.88",
-  "versionCode": 58,
+  "versionName": "0.89",
+  "versionCode": 59,
   "publishedAt": "2026-12-28",
-  "size": 28204686,
-  "md5": "3aeb5e95ae21bd2701d469e85bb26a9e",
-  "sha256": "0f39bb8503f7598948862a016999cd03c4527f81b121915129daa05f0e2b5f23",
+  "size": 28204690,
+  "md5": "17bbd0d8be9cdac889eb00682a9fb7ad",
+  "sha256": "5f1ca72f34cad56f82c1025a25b060c11e8597a3b542285f4f66a4d932a543dc",
   "minVersionCode": 1,
-  "apk": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.88/MazdaCommand_0.88.apk",
+  "apk": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.89/MazdaCommand_0.89.apk",
   "mirrors": {
-    "github": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.88/MazdaCommand_0.88.apk",
-    "gitee": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.88/MazdaCommand_0.88.apk"
+    "github": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.89/MazdaCommand_0.89.apk",
+    "gitee": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v0.89/MazdaCommand_0.89.apk"
   },
-  "notes": "0.88 更新：\n修复蓝牙开关卡死、长按启动自动解锁与车门状态回显；无感重连与指令响应提速\n\n- 修复侧栏「蓝牙连接」开关打开连上后再关闭关不掉、整页卡死：关闭改为异步下发，关掉后断开不再自行重扫；等待弹窗可点「取消连接」、最多 25 秒自动收起。\n- 长按启动、运转态长按熄火不再弹出「车辆启动熄火」选择框，改为静默下发（失败才提示）；短按与反馈弹窗保持原厂流程。\n- 长按启动后的自动解锁按旧版 JS 重做：确认发动机运转并稳定 1.6 秒后再发解锁，不再启动后 1~2 秒抢发；发完回读车锁，8 秒未解锁补发、最多 3 次，45 秒超时；三次解锁全部走云端 /car/ctrl，锁屏或切到后台也能完成。\n- 修复「车已经锁了、App 还显示解锁，点启动被车辆未关锁拦住」：状态改为以网络为主——/car/status 轮询与 WS 推送整份覆盖锁、门、窗、发动机，蓝牙 0x0A 只做两次轮询之间的实时补充；锁/解锁后第 8、12 秒再各回查一次。\n- 远程启动后拉开车门熄火：已调整自动解锁时序（不再抢发）与状态回读（网络为主、自动解锁全云端），该现象仍需实车确认。\n- 控车指令恢复旧版 JS 串行队列（相邻两条至少间隔 900ms）；无感关闭时不再每秒读取 RSSI（对齐原厂），减少车机反复踢断蓝牙。\n- 修复桌面小组件按钮指纹校验：独立任务弹出，校验结束回到桌面不露出主界面；指纹弹窗异常时留在本页降级为两次点击确认。\n- 解锁后 30 秒没开门就自动回锁：改为 90 秒且人已离开近场才回锁。\n- 无感蓝牙重连提速：断连后 300ms 内开始重试、退避封顶 20 秒、取消 60 秒被动等待；无感解锁/锁车指令改为写出即成功，回执由后台继续核对并记日志。"
+  "notes": "0.89 更新：\n修复远程启动后上车提示未检测到钥匙（发动机运转期隔离蓝牙与无感）"
 }
