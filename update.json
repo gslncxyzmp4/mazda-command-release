@@ -1,15 +1,15 @@
 {
-  "versionName": "0.91",
-  "versionCode": 61,
-  "publishedAt": "2026-12-28",
-  "size": 28304554,
-  "md5": "d58774bf85a2d0598c4aa186a24ee180",
-  "sha256": "b4537d75702d0977e3885a060899ad5ba52cdc660473272751579dea7be11c5e",
+  "versionName": "0.92",
+  "versionCode": 62,
+  "publishedAt": "2026-12-29",
+  "size": 28509807,
+  "md5": "299085968153fb808f4cfedb85131a5a",
+  "sha256": "cdc33e4380bedda14fd766eeb8a38bf9469cff1bbfd59f8b38d1fa493f7bf20e",
   "minVersionCode": 1,
-  "apk": "https://gitee.com/gslncxyzmp4/mazda-command-release/releases/download/v0.91/MazdaCommand_0.91.apk",
+  "apk": "https://gitee.com/gslncxyzmp4/mazda-command-release/releases/download/v0.92/MazdaCommand_0.92.apk",
   "mirrors": {
-    "github": "https://gitee.com/gslncxyzmp4/mazda-command-release/releases/download/v0.91/MazdaCommand_0.91.apk",
-    "gitee": "https://gitee.com/gslncxyzmp4/mazda-command-release/releases/download/v0.91/MazdaCommand_0.91.apk"
+    "github": "https://gitee.com/gslncxyzmp4/mazda-command-release/releases/download/v0.92/MazdaCommand_0.92.apk",
+    "gitee": "https://gitee.com/gslncxyzmp4/mazda-command-release/releases/download/v0.92/MazdaCommand_0.92.apk"
   },
-  "notes": "0.91 更新：\n无感主页极简化：只留开关/校准/距离，其余功能收进更多二级弹窗，适配横屏折叠屏\n\n- 主页只保留总开关、状态与告警、无感解闭锁雷达（在雷达上拖调解锁/锁车距离）和「开始校准（约 2 分钟）」大按钮；校准默认走校准 v2 快速版，已校准后显示「重新校准」\n- 自动解锁、自动锁车、90 秒未开门自动回锁、锁屏时不自动解锁、锁车回差、传感器灵敏度、影子模式、5 个功能回退开关、传感器自检与运动识别授权、蓝牙三档旧校准、最近动作记录与日志回放，全部收进「更多 ⋯ → 高级与调试（测试 / 排障）」二级弹窗，功能一个未删，默认值按最优自动生效\n- 「使用说明与日志」改为二级弹窗：顶部只留三步怎么用，详细规则折叠在「查看详细规则（原理与排障）」里；保留运行日志展开/复制/导出 TXT/导出诊断包/清空日志/重新查看引导\n- 「临时暂停（洗车 / 代泊）」收进「更多 ⋯」菜单；「后台保活与权限」保留为主页一行可折叠摘要，直接显示通知/电池/自启动状态\n- 二级弹窗统一使用 RightPaneDialog：不压暗背景、点外部关闭；横屏自动收进右侧内容栏（不遮左侧雷达和 Dock），折叠屏半折叠自动避让铰链，竖屏/平板居中显示，内容独立滚动\n- 新手引导文案同步为「开总开关 → 开始校准 → 完成」；日志清空界面测试适配新入口「更多 ⋯ → 使用说明与日志」，全量 756 项单测通过"
+  "notes": "0.92 更新：\n- 修复桌面小组件编辑器与桌面显示不一致：桌面渲染尺寸取错导致位图被压扁、字号变小、位置偏移；现在桌面、设置页预览与编辑器按同一真实宽高比和换算渲染，编辑器拖好的位置、大小、字号回到桌面一致\n- 优化启动画面：系统启动窗与自家开屏统一（青蓝底 + 银色车标，不再白底绿图标）；去掉开屏淡入，首帧直接显示开屏画面；启动首帧改由原生视图直接贴图，系统启动窗纯色停留明显缩短\n- 冷启动、划掉重开、后台时从桌面图标再点开都完整播放开屏动画；通知、小组件等跳转不会误触发"
 }
