@@ -1,15 +1,15 @@
 {
-  "versionName": "1.0.1",
-  "versionCode": 64,
+  "versionName": "1.0.4",
+  "versionCode": 67,
   "publishedAt": "2026-12-31",
   "size": 55065484,
-  "md5": "ab872c6faf0ae0d9cd829d49c17405a6",
-  "sha256": "9fb503b8dddd4a71a5065c6b71f86a5ba8e32f053d7b916e545ff4bd84f3ba39",
+  "md5": "15daf73a3aa0abb673a23c95f73b89b7",
+  "sha256": "3f9c2cc3dea9ae938f6b1ce2e556c67d78153c0d793ef09ae2934aba02b9e4d4",
   "minVersionCode": 1,
-  "apk": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v1.0.1/MazdaCommand_1.0.1.apk",
+  "apk": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v1.0.4/MazdaCommand_1.0.4.apk",
   "mirrors": {
-    "github": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v1.0.1/MazdaCommand_1.0.1.apk",
-    "gitee": "https://gitee.com/gslncxyzmp4/mazda-command-release/releases/download/v1.0.1/MazdaCommand_1.0.1.apk"
+    "github": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v1.0.4/MazdaCommand_1.0.4.apk",
+    "gitee": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v1.0.4/MazdaCommand_1.0.4.apk"
   },
-  "notes": "1.0.1 更新：\n新增 车辆启动顶部双表盘：左转速表 0–8（红线 6.5–8）、右车速表 0–260（每 20 标数）、车速表底部档位 P/R/N/D；液态玻璃表壳（深浅主题自适应）+ 阻尼弹簧指针连续跟随；车速/转速 1 秒刷新，仅竖屏启动时显示（隐藏抽屉按钮与天气）。\n修复：昂克赛拉前后车牌贴合车身（不悬浮、不放大，后牌不再发暗）；阿特兹 / 次世代 / CX-5 / CX-4 启动后机盖半透明可见发动机舱；车模显示区域取消上下左右裁剪并下移让位。"
+  "notes": "1.0.4 更新：\n新增车辆页信息卡、油箱容积与启停过渡动画"
 }
