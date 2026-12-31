@@ -1,15 +1,15 @@
 {
-  "versionName": "1.0",
-  "versionCode": 63,
+  "versionName": "1.0.1",
+  "versionCode": 64,
   "publishedAt": "2026-12-31",
-  "size": 55045628,
-  "md5": "8ba2458e5e57ed920de000f78c18f6a0",
-  "sha256": "7422d7c862983aae07d640aeadc2abbed74e84f74629bb708723f171780872ec",
+  "size": 55065484,
+  "md5": "ab872c6faf0ae0d9cd829d49c17405a6",
+  "sha256": "9fb503b8dddd4a71a5065c6b71f86a5ba8e32f053d7b916e545ff4bd84f3ba39",
   "minVersionCode": 1,
-  "apk": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v1.0/MazdaCommand_1.0.apk",
+  "apk": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v1.0.1/MazdaCommand_1.0.1.apk",
   "mirrors": {
-    "github": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v1.0/MazdaCommand_1.0.apk",
-    "gitee": "https://gitee.com/gslncxyzmp4/mazda-command-release/releases/download/v1.0/MazdaCommand_1.0.apk"
+    "github": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v1.0.1/MazdaCommand_1.0.1.apk",
+    "gitee": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v1.0.1/MazdaCommand_1.0.1.apk"
   },
-  "notes": "1.0 更新：\n正式版 新增 3D 车模（阿特兹/次世代/CX-5/CX-4/昂克赛拉五款）与真机 bug 修复\n\n- 新增 3D 车模与五款车型（含新车型昂克赛拉：无活动件、六色车漆、流星灰调色）\n- 车辆页手势/惯性/横屏分栏/控车盘 138%/天气弹窗/预测返回/消息中心自动展开/小组件文字与确认/启停弹窗精简\n- 更新日志新增 1.0 正式版条目，版本号 1.0 (63)"
+  "notes": "1.0.1 更新：\ndocs: 版本号同步 1.0.1 / 64 并记录更新日志与发版"
 }
