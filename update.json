@@ -9,7 +9,7 @@
   "apk": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v1.0.1/MazdaCommand_1.0.1.apk",
   "mirrors": {
     "github": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v1.0.1/MazdaCommand_1.0.1.apk",
-    "gitee": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v1.0.1/MazdaCommand_1.0.1.apk"
+    "gitee": "https://gitee.com/gslncxyzmp4/mazda-command-release/releases/download/v1.0.1/MazdaCommand_1.0.1.apk"
   },
-  "notes": "1.0.1 更新：\ndocs: 版本号同步 1.0.1 / 64 并记录更新日志与发版"
+  "notes": "1.0.1 更新：\n新增 车辆启动顶部双表盘：左转速表 0–8（红线 6.5–8）、右车速表 0–260（每 20 标数）、车速表底部档位 P/R/N/D；液态玻璃表壳（深浅主题自适应）+ 阻尼弹簧指针连续跟随；车速/转速 1 秒刷新，仅竖屏启动时显示（隐藏抽屉按钮与天气）。\n修复：昂克赛拉前后车牌贴合车身（不悬浮、不放大，后牌不再发暗）；阿特兹 / 次世代 / CX-5 / CX-4 启动后机盖半透明可见发动机舱；车模显示区域取消上下左右裁剪并下移让位。"
 }
