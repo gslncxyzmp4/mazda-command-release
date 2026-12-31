@@ -1,15 +1,15 @@
 {
-  "versionName": "0.92",
-  "versionCode": 62,
-  "publishedAt": "2026-12-29",
-  "size": 28509807,
-  "md5": "299085968153fb808f4cfedb85131a5a",
-  "sha256": "cdc33e4380bedda14fd766eeb8a38bf9469cff1bbfd59f8b38d1fa493f7bf20e",
+  "versionName": "1.0",
+  "versionCode": 63,
+  "publishedAt": "2026-12-31",
+  "size": 55045628,
+  "md5": "8ba2458e5e57ed920de000f78c18f6a0",
+  "sha256": "7422d7c862983aae07d640aeadc2abbed74e84f74629bb708723f171780872ec",
   "minVersionCode": 1,
-  "apk": "https://gitee.com/gslncxyzmp4/mazda-command-release/releases/download/v0.92/MazdaCommand_0.92.apk",
+  "apk": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v1.0/MazdaCommand_1.0.apk",
   "mirrors": {
-    "github": "https://gitee.com/gslncxyzmp4/mazda-command-release/releases/download/v0.92/MazdaCommand_0.92.apk",
-    "gitee": "https://gitee.com/gslncxyzmp4/mazda-command-release/releases/download/v0.92/MazdaCommand_0.92.apk"
+    "github": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v1.0/MazdaCommand_1.0.apk",
+    "gitee": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v1.0/MazdaCommand_1.0.apk"
   },
-  "notes": "0.92 更新：\n- 修复桌面小组件编辑器与桌面显示不一致：桌面渲染尺寸取错导致位图被压扁、字号变小、位置偏移；现在桌面、设置页预览与编辑器按同一真实宽高比和换算渲染，编辑器拖好的位置、大小、字号回到桌面一致\n- 优化启动画面：系统启动窗与自家开屏统一（青蓝底 + 银色车标，不再白底绿图标）；去掉开屏淡入，首帧直接显示开屏画面；启动首帧改由原生视图直接贴图，系统启动窗纯色停留明显缩短\n- 冷启动、划掉重开、后台时从桌面图标再点开都完整播放开屏动画；通知、小组件等跳转不会误触发"
+  "notes": "1.0 更新：\n正式版 新增 3D 车模（阿特兹/次世代/CX-5/CX-4/昂克赛拉五款）与真机 bug 修复\n\n- 新增 3D 车模与五款车型（含新车型昂克赛拉：无活动件、六色车漆、流星灰调色）\n- 车辆页手势/惯性/横屏分栏/控车盘 138%/天气弹窗/预测返回/消息中心自动展开/小组件文字与确认/启停弹窗精简\n- 更新日志新增 1.0 正式版条目，版本号 1.0 (63)"
 }
