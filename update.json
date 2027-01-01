@@ -1,15 +1,15 @@
 {
-  "versionName": "1.0.6",
-  "versionCode": 69,
+  "versionName": "1.0.7",
+  "versionCode": 70,
   "publishedAt": "2027-01-01",
   "size": 55098256,
-  "md5": "8f499d9dcc7b8f52dfe6d169207b5419",
-  "sha256": "78974d38da41ec4417a261c1eac9545366456eb19383edd754bd9ef4c8b7001b",
+  "md5": "e8adc1a7013a36448c79ce632ff26044",
+  "sha256": "f2a3e7f54fc7e57b445e172d755dc23d80fff14def42371c5ec157216844b99a",
   "minVersionCode": 1,
-  "apk": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v1.0.6/MazdaCommand_1.0.6.apk",
+  "apk": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v1.0.7/MazdaCommand_1.0.7.apk",
   "mirrors": {
-    "github": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v1.0.6/MazdaCommand_1.0.6.apk",
-    "gitee": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v1.0.6/MazdaCommand_1.0.6.apk"
+    "github": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v1.0.7/MazdaCommand_1.0.7.apk",
+    "gitee": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v1.0.7/MazdaCommand_1.0.7.apk"
   },
-  "notes": "1.0.6 更新：\n仪表盘马自达原厂风格与界面优化、小组件与无感解锁修复\n\n- 车辆页顶部双表盘升级马自达原厂风格：红渐变指针、外圈银环、红线区、银帽，深浅主题跟随\n- 全 App 按钮立体液态玻璃、消息中心三点菜单 + 分类全部已读\n- 修复 3D 乱跳、横屏车模变大、小组件双击不下发、长按启动不自动解锁、开屏闪退、表盘内圈弧线、信息卡基线、天气弹窗、流星灰颜色\n- 开屏与设置页滑动卡顿优化、24h 预报压缩、界面间距收紧"
+  "notes": "1.0.7 更新：\n修复小组件二次确认窗口过短导致点两次不下发\n\n- 小组件四个按钮二次确认窗口由 3 秒放宽到 5 秒，修复点两次命令不下发\n- 命令下发期间「发送中」提示不被并发刷新覆盖\n- 下发失败不再误清用户刚点出的新待确认\n- 新增场景仿真测试 WidgetCtrlDispatchSimTest（快速双击/刷新不抢占/失败不误清）"
 }
