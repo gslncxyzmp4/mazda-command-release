@@ -1,15 +1,15 @@
 {
-  "versionName": "1.0.9",
-  "versionCode": 72,
+  "versionName": "1.0.10",
+  "versionCode": 73,
   "publishedAt": "2027-01-01",
-  "size": 55099000,
-  "md5": "6b52e2b988e1f06846ed56918c9598da",
-  "sha256": "da8bae3feb904ae3e27430492254a023b19491e37fca62541cc71cd6675ea8c5",
+  "size": 55183399,
+  "md5": "1b7a0c415039391631adf2ea280e82f1",
+  "sha256": "0cce799a5cdb7f82e9198de5808e90296c39a210d2d2b99fdbd94542227d4989",
   "minVersionCode": 1,
-  "apk": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v1.0.9/MazdaCommand_1.0.9.apk",
+  "apk": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v1.0.10/MazdaCommand_1.0.10.apk",
   "mirrors": {
-    "github": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v1.0.9/MazdaCommand_1.0.9.apk",
-    "gitee": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v1.0.9/MazdaCommand_1.0.9.apk"
+    "github": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v1.0.10/MazdaCommand_1.0.10.apk",
+    "gitee": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v1.0.10/MazdaCommand_1.0.10.apk"
   },
-  "notes": "1.0.9 更新：\n恢复 3D 车模镜头动画（复位平滑转回、开车门与后备箱自动转视角）"
+  "notes": "1.0.10 更新：\n彻底修复小米 HyperOS 小组件点击无响应（广播改发 Provider 自身、去掉签名权限），下发调度层对齐原厂 WorkManager"
 }
