@@ -1,15 +1,15 @@
 {
-  "versionName": "1.0.5",
-  "versionCode": 68,
-  "publishedAt": "2026-12-31",
-  "size": 55081868,
-  "md5": "27651be0379273638c9502c232c3303b",
-  "sha256": "bf314e2e85b6e96684ff2e949c0549302159d3548ed11d53ba1d8a657d3caa26",
+  "versionName": "1.0.6",
+  "versionCode": 69,
+  "publishedAt": "2027-01-01",
+  "size": 55098256,
+  "md5": "8f499d9dcc7b8f52dfe6d169207b5419",
+  "sha256": "78974d38da41ec4417a261c1eac9545366456eb19383edd754bd9ef4c8b7001b",
   "minVersionCode": 1,
-  "apk": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v1.0.5/MazdaCommand_1.0.5.apk",
+  "apk": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v1.0.6/MazdaCommand_1.0.6.apk",
   "mirrors": {
-    "github": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v1.0.5/MazdaCommand_1.0.5.apk",
-    "gitee": "https://gitee.com/gslncxyzmp4/mazda-command-release/releases/download/v1.0.5/MazdaCommand_1.0.5.apk"
+    "github": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v1.0.6/MazdaCommand_1.0.6.apk",
+    "gitee": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v1.0.6/MazdaCommand_1.0.6.apk"
   },
-  "notes": "1.0.5 更新：\n新增车辆页面横屏模式\n\n新增车辆页面横屏模式"
+  "notes": "1.0.6 更新：\n仪表盘马自达原厂风格与界面优化、小组件与无感解锁修复\n\n- 车辆页顶部双表盘升级马自达原厂风格：红渐变指针、外圈银环、红线区、银帽，深浅主题跟随\n- 全 App 按钮立体液态玻璃、消息中心三点菜单 + 分类全部已读\n- 修复 3D 乱跳、横屏车模变大、小组件双击不下发、长按启动不自动解锁、开屏闪退、表盘内圈弧线、信息卡基线、天气弹窗、流星灰颜色\n- 开屏与设置页滑动卡顿优化、24h 预报压缩、界面间距收紧"
 }
