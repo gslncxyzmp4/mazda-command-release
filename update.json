@@ -9,7 +9,7 @@
   "apk": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v1.0.18/MazdaCommand_1.0.18.apk",
   "mirrors": {
     "github": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v1.0.18/MazdaCommand_1.0.18.apk",
-    "gitee": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v1.0.18/MazdaCommand_1.0.18.apk"
+    "gitee": "https://gitee.com/gslncxyzmp4/mazda-command-release/releases/download/v1.0.18/MazdaCommand_1.0.18.apk"
   },
   "notes": "1.0.18 更新：\n后台关闭后重新打开默认回到车辆首页"
 }
