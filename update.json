@@ -9,7 +9,7 @@
   "apk": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v1.0.14/MazdaCommand_1.0.14.apk",
   "mirrors": {
     "github": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v1.0.14/MazdaCommand_1.0.14.apk",
-    "gitee": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v1.0.14/MazdaCommand_1.0.14.apk"
+    "gitee": "https://gitee.com/gslncxyzmp4/mazda-command-release/releases/download/v1.0.14/MazdaCommand_1.0.14.apk"
   },
   "notes": "1.0.14 更新：\n冷启动恢复上次页面、新增诊断中心、启动马达声开关改为常显"
 }
