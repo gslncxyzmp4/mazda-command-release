@@ -9,7 +9,7 @@
   "apk": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v1.0.16/MazdaCommand_1.0.16.apk",
   "mirrors": {
     "github": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v1.0.16/MazdaCommand_1.0.16.apk",
-    "gitee": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v1.0.16/MazdaCommand_1.0.16.apk"
+    "gitee": "https://gitee.com/gslncxyzmp4/mazda-command-release/releases/download/v1.0.16/MazdaCommand_1.0.16.apk"
   },
   "notes": "1.0.16 更新：\n定位页天气卡片布局整合优化"
 }
