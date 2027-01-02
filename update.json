@@ -1,15 +1,15 @@
 {
-  "versionName": "1.0.18",
-  "versionCode": 81,
+  "versionName": "1.0.19",
+  "versionCode": 82,
   "publishedAt": "2027-01-02",
-  "size": 55183451,
-  "md5": "462c702cdb1400f2067bc6f8461ff09f",
-  "sha256": "e93a7cebb4eba4b34f2e908294ea114c9f6bd79a4e7a7ba557a70998fc528dc6",
+  "size": 55183439,
+  "md5": "8beb345e1c8518101229f5c96f674bd5",
+  "sha256": "11edd8b3ecdbf791600c345590c1ed43bec6bca0f604b8024bd8b5fae887c050",
   "minVersionCode": 1,
-  "apk": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v1.0.18/MazdaCommand_1.0.18.apk",
+  "apk": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v1.0.19/MazdaCommand_1.0.19.apk",
   "mirrors": {
-    "github": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v1.0.18/MazdaCommand_1.0.18.apk",
-    "gitee": "https://gitee.com/gslncxyzmp4/mazda-command-release/releases/download/v1.0.18/MazdaCommand_1.0.18.apk"
+    "github": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v1.0.19/MazdaCommand_1.0.19.apk",
+    "gitee": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v1.0.19/MazdaCommand_1.0.19.apk"
   },
-  "notes": "1.0.18 更新：\n后台关闭后重新打开默认回到车辆首页"
+  "notes": "1.0.19 更新：\n优化 3D 车模幻影银与车牌配色"
 }
