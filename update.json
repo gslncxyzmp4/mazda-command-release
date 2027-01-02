@@ -1,15 +1,15 @@
 {
-  "versionName": "1.0.13",
-  "versionCode": 76,
+  "versionName": "1.0.12",
+  "versionCode": 75,
   "publishedAt": "2027-01-02",
   "size": 55183451,
-  "md5": "18d5fce636fd9c165017f2e40b364f6e",
-  "sha256": "3c7937ff1e0770d9c9b42735c13b4698dcdfb913e14b912b0fc111931a22b64f",
+  "md5": "b588dea4572910e93b99d6a8ef9c02a0",
+  "sha256": "60011333904625529fd936ebbf32b2eb5a76b38f587eb9feaa316b5d00c902ea",
   "minVersionCode": 1,
-  "apk": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v1.0.13/MazdaCommand_1.0.13.apk",
+  "apk": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v1.0.12/MazdaCommand_1.0.12.apk",
   "mirrors": {
-    "github": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v1.0.13/MazdaCommand_1.0.13.apk",
-    "gitee": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v1.0.13/MazdaCommand_1.0.13.apk"
+    "github": "https://github.com/gslncxyzmp4/mazda-command-release/releases/download/v1.0.12/MazdaCommand_1.0.12.apk",
+    "gitee": "https://gitee.com/gslncxyzmp4/mazda-command-release/releases/download/v1.0.12/MazdaCommand_1.0.12.apk"
   },
-  "notes": "1.0.13 更新：\n更新日志文案修正"
+  "notes": "1.0.12 更新：\n更换正式签名（Mazda Control）、恢复夜间伴你回家亮灯规则"
 }
